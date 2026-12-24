@@ -15,49 +15,49 @@ Moscow Exchange	public_ppif		public_ppif				rgb(75, 0, 130)
 Moscow Exchange	state_bond		state_bond				rgb(178, 34, 34)		
 Moscow Exchange	stock_mortgage		stock_mortgage				rgb(0, 206, 209)		
 Moscow Exchange	subfederal_bond		subfederal_bond				rgb(123, 104, 238)		
-Moscow Exchange	Conglomerate		Холдинги				rgb(160,98,49)		
-Moscow Exchange	Real Estate		Строительство				rgb(106,86,137)		
+Moscow Exchange	Diversified Holdings		Холдинги				rgb(160,98,49)		
+Moscow Exchange	Real Estate		Недвижимость				rgb(106,86,137)		
 Moscow Exchange	Consumer		Потребительский сектор				rgb(102,77,80)		
 Moscow Exchange	Utilities		Электроэнергетика				rgb(96,98,106)		
 Moscow Exchange	Telecommunications		Телекоммуникации				rgb(106,228,127)		
 Moscow Exchange	Transportation		Транспорт				rgb(54,104,114)		
 Moscow Exchange	Health Care		Здравоохранение				rgb(163,90,253)		
 Moscow Exchange	Industrials		Промышленность				rgb(202,224,92)		
-Moscow Exchange	Technology		Информационные технологии				rgb(183,50,68)		
+Moscow Exchange	Information Technology		Информационные технологии				rgb(183,50,68)		
 Moscow Exchange	Foreign Companies		Foreign Companies				rgb(32, 178, 170)		
-Moscow Exchange	Chemicals and Pertochemicals		Химия и нефтехимия				rgb(54,114,64)		
+Moscow Exchange	Chemicals and Petrochemicals		Химия и нефтехимия				rgb(54,114,64)		
 Moscow Exchange	Metals and Mining		Металлы и добыча				rgb(199,131,37)		
-Moscow Exchange	Finance		Финансы				rgb(139,54,62)		
+Moscow Exchange	Financials		Финансы				rgb(139,54,62)		
 Moscow Exchange	Energy (Oil, Gas, Coal)		Энергоресурсы (Нефть, газ, уголь)				rgb(44,129,146)		
 Moscow Exchange	exchange_ppif		exchange_ppif				rgb(218, 112, 214)		
-Chemicals and Pertochemicals	AKRN	Acron	Акрон	Акрон ПАО ао	2006-10-11			291370	18840493
-Chemicals and Pertochemicals	AZKM	Azot	Азот ао	КОАО Азот ао	2008-08-28	2012-12-25			
-Chemicals and Pertochemicals	DGBZ	Dorogobuzh	Дорогбж ао	Дорогобуж ПАО ао	2006-12-21	2018-02-28			
-Chemicals and Pertochemicals	DGBZP	Dorogobuzh ap	Дорогбж ап	Дорогобуж ПАО ап	2006-12-21	2016-02-02			
-Chemicals and Pertochemicals	HIMC	Himprom ao	Химпром ао	Химпром ПАО ао	2011-12-14	2022-12-13			
-Chemicals and Pertochemicals	HIMCP	Himprom ap	Химпром ап	Химпром ПАО ап	2011-12-14				
-Chemicals and Pertochemicals	IDJT	IDJAT	ИДЖАТ	ПАО ИДЖАТ	2014-04-25	2020-05-24			
-Chemicals and Pertochemicals	KAZT	Kuib.Azot ao	Куйбазот	Куйбышевазот ПАО ао	2011-12-14				
-Chemicals and Pertochemicals	KAZTP	Kuibishevazot ap	Куйбазот-п	Куйбышевазот ПАО ап	2011-12-14				
-Chemicals and Pertochemicals	KUOS	KNOS	КНОС-ао	Куйбышевнефтеоргсинтез (ОАО)ао	2008-10-14	2011-08-09			
-Chemicals and Pertochemicals	KSGR	Koks ao	Кокс ао	Кокс ПАО ао	2011-02-04	2022-12-13			
-Chemicals and Pertochemicals	KZOS	PAO Organicheskiy Sintez ao	ОргСинт ао	ПАО Органический синтез ао	2011-12-05			1929545	22788354
-Chemicals and Pertochemicals	KZOSP	PAO Organicheskiy Sintez ap	ОргСинт ап	ПАО Органический синтез ап	2011-12-05			1929545	22788354
-Chemicals and Pertochemicals	NEKK	NEKK	iНЕКК ао	НЕКК ОАО ао	2009-04-08	2014-09-19			
-Chemicals and Pertochemicals	NKNC	Niznekamskneftekhim ao	НКНХ ао	Нижнекамскнефтехим ПАО ао	2008-04-04			359932	7199145
-Chemicals and Pertochemicals	NKNCP	Niznekamskneftekhim (pref)	НКНХ ап	Нижнекамскнефтехим ПАО ап	2008-04-04			359932	7199145
-Chemicals and Pertochemicals	PHOR	PhosAgro ao	ФосАгро ао	ФосАгро ПАО ао	2011-07-18			158697	11458933
-Chemicals and Pertochemicals	PHOR-001D	PhosAgro ao 001D	ФосАгро 1D	ФосАгро ОАО ао 001D	2013-07-03	2013-10-22		158697	11458933
-Chemicals and Pertochemicals	UFNC	Ufaneftekhim	Уфанефтехим-ао	Уфанефтехим ПАО ао	2004-08-06	2012-10-02			
-Chemicals and Pertochemicals	UFNCP	Ufaneftekhim pref	Уфанефтехим-ап	Уфанефтехим ПАО ап	2009-04-29	2012-10-02			
-Chemicals and Pertochemicals	UFOS	Ufaorgsyntez	Уфаоргсинтез-ао	Уфаоргсинтез ПАО ао	2004-08-09	2014-06-24			
-Chemicals and Pertochemicals	UFOSP	Ufaorgsyntez pref	Уфаоргсинтез-ап	Уфаоргсинтез ПАО ап	2004-08-09				
-Chemicals and Pertochemicals	URKA	Uralkaliy	Уркалий-ао	Уралкалий ПАО ао	2007-11-07	2022-12-13			
-Chemicals and Pertochemicals	VLHZ	VHZ	ВХЗ-ао	Владимирский химич.з-д(ПАО) ао	2006-07-12				
-Conglomerate	AFKS	AFK Sistema	Система ао	АФК Система ПАО ао	2007-12-12			158888	7789129
-Conglomerate	ENPG	EN+ GROUP IPJSC ORD SHS	ЭН+ГРУП ао	МКПАО ЭН+ ГРУП ао	2020-02-18			1909698	14255691
-Conglomerate	ENPL	GDR En+Group ORD SHS	ENPL-гдр	ГДР МКПАО ЭН+ ГРУП ORD SHS	2017-11-08	2020-04-17		1909698	14255691
-Conglomerate	GRNT	CityInnovativeTechnologies ao	ГИТ ао	ГородскиеИнновацТехнологии ао	2015-10-21	2019-08-13			
+Chemicals and Petrochemicals	AKRN	Acron	Акрон	Акрон ПАО ао	2006-10-11			291370	18840493
+Chemicals and Petrochemicals	AZKM	Azot	Азот ао	КОАО Азот ао	2008-08-28	2012-12-25			
+Chemicals and Petrochemicals	DGBZ	Dorogobuzh	Дорогбж ао	Дорогобуж ПАО ао	2006-12-21	2018-02-28			
+Chemicals and Petrochemicals	DGBZP	Dorogobuzh ap	Дорогбж ап	Дорогобуж ПАО ап	2006-12-21	2016-02-02			
+Chemicals and Petrochemicals	HIMC	Himprom ao	Химпром ао	Химпром ПАО ао	2011-12-14	2022-12-13			
+Chemicals and Petrochemicals	HIMCP	Himprom ap	Химпром ап	Химпром ПАО ап	2011-12-14				
+Chemicals and Petrochemicals	IDJT	IDJAT	ИДЖАТ	ПАО ИДЖАТ	2014-04-25	2020-05-24			
+Chemicals and Petrochemicals	KAZT	Kuib.Azot ao	Куйбазот	Куйбышевазот ПАО ао	2011-12-14				
+Chemicals and Petrochemicals	KAZTP	Kuibishevazot ap	Куйбазот-п	Куйбышевазот ПАО ап	2011-12-14				
+Chemicals and Petrochemicals	KUOS	KNOS	КНОС-ао	Куйбышевнефтеоргсинтез (ОАО)ао	2008-10-14	2011-08-09			
+Chemicals and Petrochemicals	KSGR	Koks ao	Кокс ао	Кокс ПАО ао	2011-02-04	2022-12-13			
+Chemicals and Petrochemicals	KZOS	PAO Organicheskiy Sintez ao	ОргСинт ао	ПАО Органический синтез ао	2011-12-05			1929545	22788354
+Chemicals and Petrochemicals	KZOSP	PAO Organicheskiy Sintez ap	ОргСинт ап	ПАО Органический синтез ап	2011-12-05			1929545	22788354
+Chemicals and Petrochemicals	NEKK	NEKK	iНЕКК ао	НЕКК ОАО ао	2009-04-08	2014-09-19			
+Chemicals and Petrochemicals	NKNC	Niznekamskneftekhim ao	НКНХ ао	Нижнекамскнефтехим ПАО ао	2008-04-04			359932	7199145
+Chemicals and Petrochemicals	NKNCP	Niznekamskneftekhim (pref)	НКНХ ап	Нижнекамскнефтехим ПАО ап	2008-04-04			359932	7199145
+Chemicals and Petrochemicals	PHOR	PhosAgro ao	ФосАгро ао	ФосАгро ПАО ао	2011-07-18			158697	11458933
+Chemicals and Petrochemicals	PHOR-001D	PhosAgro ao 001D	ФосАгро 1D	ФосАгро ОАО ао 001D	2013-07-03	2013-10-22		158697	11458933
+Chemicals and Petrochemicals	UFNC	Ufaneftekhim	Уфанефтехим-ао	Уфанефтехим ПАО ао	2004-08-06	2012-10-02			
+Chemicals and Petrochemicals	UFNCP	Ufaneftekhim pref	Уфанефтехим-ап	Уфанефтехим ПАО ап	2009-04-29	2012-10-02			
+Chemicals and Petrochemicals	UFOS	Ufaorgsyntez	Уфаоргсинтез-ао	Уфаоргсинтез ПАО ао	2004-08-09	2014-06-24			
+Chemicals and Petrochemicals	UFOSP	Ufaorgsyntez pref	Уфаоргсинтез-ап	Уфаоргсинтез ПАО ап	2004-08-09				
+Chemicals and Petrochemicals	URKA	Uralkaliy	Уркалий-ао	Уралкалий ПАО ао	2007-11-07	2022-12-13			
+Chemicals and Petrochemicals	VLHZ	VHZ	ВХЗ-ао	Владимирский химич.з-д(ПАО) ао	2006-07-12				
+Diversified Holdings	AFKS	AFK Sistema	Система ао	АФК Система ПАО ао	2007-12-12			158888	7789129
+Diversified Holdings	ENPG	EN+ GROUP IPJSC ORD SHS	ЭН+ГРУП ао	МКПАО ЭН+ ГРУП ао	2020-02-18			1909698	14255691
+Diversified Holdings	ENPL	GDR En+Group ORD SHS	ENPL-гдр	ГДР МКПАО ЭН+ ГРУП ORD SHS	2017-11-08	2020-04-17		1909698	14255691
+Diversified Holdings	GRNT	CityInnovativeTechnologies ao	ГИТ ао	ГородскиеИнновацТехнологии ао	2015-10-21	2019-08-13			
 Real Estate	APRI	APRI	АПРИ	АПРИ	2024-07-30				
 Real Estate	ETLN	GDR ETALON GROUP PLC ORD SHS	ETLN-гдр	ГДР ETALON GROUP PLC ORD SHS	2020-02-03				
 Real Estate	GLRX	GloraX	ГЛОРАКС	ПАО ГЛОРАКС	2025-10-31			8976182	
@@ -336,103 +336,103 @@ Energy (Oil, Gas, Coal)	UKUZ	Uzhnyi Kuzbass	ЮжКузб. ао	Южный Куз
 Energy (Oil, Gas, Coal)	VJGZ	Vareganneftegaz ao	Варьеган	ННК-Варьеганнефтегаз ПАО ао	2011-12-14				
 Energy (Oil, Gas, Coal)	VJGZP	Vareganneftegaz ap	Варьеган-п	ННК-Варьеганнефтегаз ПАО ап	2011-12-14				
 Energy (Oil, Gas, Coal)	YAKG	YaTEK ao	ЯТЭК ао	Якутская топл.-энерг. комп. ао	2011-12-09				
-Finance	ABBN	Bank of Astana	БанкАстаны	АО Банк Астаны	2017-12-05	2018-09-27			
-Finance	ACKO	ASKO ao	АСКО ао	АСКО ПАО ао	2017-07-11				
-Finance	ALBK	Best Efforts Bank ao	БестЭфБ ао	Бест Эффортс Банк ПАО ао	2012-05-15	2021-10-11			
-Finance	ANGA	ANGA	Ангара ао	Ангара ИЦ ОАО ао	2007-05-15	2014-05-30			
-Finance	ARSA	UK Arsagera	Арсагера	УК Арсагера ПАО-ао	2008-04-07				
-Finance	AVAN	AKB AVANGARD	Авангрд-ао	АКБ АВАНГАРД ПАО ао	2012-07-09				
-Finance	BACT	Public Joint-Stock Company BiznesAktiv	ОАО БизнесАктив	Открытое акционерное общество БизнесАктив	2009-09-30	2012-12-28			
-Finance	BSPB	BSP	БСП ао	ПАО Банк Санкт-Петербург ао	2008-03-19			406173	5326593
-Finance	BSPBP	BSP ap	БСП ап	Банк Санкт-Петербург ап	2021-01-26			406173	5326593
-Finance	CARM	STG	СТГ	СТГ ао	2023-07-03				
-Finance	CBOM	MKB ao	МКБ ао	МКБ ПАО ао	2015-06-22			1342810	55528555
-Finance	CITB	KIT Finans Bank ao	КитФинБ ао	КИТ Финанс Инвест. Банк ОАО ао	2011-12-16	2014-05-08			
-Finance	DERZP	DERZHAVA pref	Держава ап	Держава ап	2020-10-09	2022-12-13			
-Finance	DIKO	DIK ao	ДИК ао	Дон.инвест.компания (ОАО) ао	2010-05-31	2012-12-28			
-Finance	DLVB	DalVostochny Bank	ДальВостБ	Дальневосточный банк ОАО	2000-08-07	2017-05-15			
-Finance	DLVBP	DalVostochny Bank p	ДальВостБп	Дальневосточный банк ОАО	2005-06-07	2017-05-15			
-Finance	DOMRF	DOM.RF	ДОМ.РФ	ПАО ДОМ.РФ	2025-11-20			916787	
-Finance	ELSI	Ligal Capital Investments ao	ЛигалКэп	Лигал Кэпитал Инвестментс ОАО	2011-11-18	2012-12-28			
-Finance	EMTI	Asset management technologies	ЭссетМен	Эссет менеджмент технолоджиз	2011-11-18	2012-12-28			
-Finance	EPLN	SAFMAR Fin.Invest. ao	САФМАР ао	САФМАР Фин.Инвестиции ПАО ао	2015-12-04	2017-12-29			
-Finance	EPLN-002D	Europlan 002D	Европлан2D	Европлан ПАО ао 002D	2016-11-28	2017-03-27			
-Finance	ERAV	Era Vodoleya	ЭраВодолея	Эра Водолея (инв.компания) ОАО	2010-08-03	2012-12-28			
-Finance	ERMK	Ermak-invest	ЕрмакИнв	Ермак-инвест ОАО ао	2009-07-14	2012-12-28			
-Finance	FLKO	FLK	ФЛК 01	ОАО Финанс-Лизинг	2004-05-18	2013-11-28			
-Finance	FSRV	FinServis	ФинСерв ао	ФинСервис (ОАО) ао	2009-09-30	2012-12-28			
-Finance	FTRE	FG FUTURE ao	БУДУЩЕЕ ао	Финансовая группа БУДУЩЕЕ ао	2016-10-20	2020-04-09			
-Finance	GAZC	Gazkon ao	ГАЗКОН-ао	ГАЗКОН (ПАО) ао	2011-09-28	2017-05-15			
-Finance	GAZC-002D	Gazkon ao 002D	ГАЗКОН-02D	ГАЗКОН (ОАО) ао 002D	2011-12-16	2017-05-15			
-Finance	GAZT	GAZ-Tek PAO ao	ГАЗ-Тек ао	ГАЗ-Тек ПАО ао	2012-01-26				
-Finance	GAZT-001D	GAZ-Tek OAO ao 001D	ГАЗ-Тек 1D	ГАЗ-Тек ОАО ао 001D	2012-01-26				
-Finance	GTLC	PAO GTL ao	ПАОДжиТиЭл	ПАО ДжиТиЭл ао	2013-02-22	2016-03-18			
-Finance	HMBO	Khanty-M bank Otkritie ao	ХМБОткр ао	ПАО Ханты-М банк Открытие ао	2015-04-01	2016-08-19			
-Finance	KUZB	Bank Kuzneckiy	КузнецкийБ	Банк Кузнецкий ПАО ао	2012-09-05				
-Finance	LEAS	Europlan	Европлан	ПАО «ЛК «Европлан»	2024-03-29				
-Finance	LINK	Link Holdings ao	Линк Холд	Линк Холдингс (ОАО) ао	2011-11-11	2017-05-15			
-Finance	MBNK	MTS Bank	МТС Банк	МТС-Банк ао	2024-04-26				
-Finance	MFBA	Moskovskaya Fond. Birja OAO ao	МФБ ао	Московская Фонд. Биржа ОАО ао	2011-04-07				
-Finance	MGKL	MGKL	МГКЛ	МГКЛ ао	2023-12-28				
-Finance	MMBM	BM-Bank	БМ-Банк	БМ-Банк акции об.	1994-12-28	2016-08-30			
-Finance	MNFD	MN-fond ao	МН-фонд ао	МН-фонд ПАО ао	2011-03-18	2019-03-18			
-Finance	MOEX	MoscowExchange	МосБиржа	ПАО Московская Биржа	2013-02-04			3632032	34129991
-Finance	MOBB	Moskovskii oblastnoi bank PAO	МосОблБанк	Московский областной банк ПАО	2012-07-20	2021-09-14			
-Finance	NBTR	NB TRAST ao	ТРАСТ ао	НБ ТРАСТ ОАО ао	2014-03-19	2015-03-20			
-Finance	NMOS	OTKRITIE FK Bank OAO ao	ОткрФКБ ао	ОАО ОТКРЫТИЕ ФК Банк ао	2011-04-19	2014-11-28			
-Finance	OFCB	OTKRITIE FK Bank PAO ao	ОткрФКБ ао	ПАО ОТКРЫТИЕ ФК Банк ао	2014-12-01	2017-12-01			
-Finance	OPIN	INGRAD	ИНГРАД ао	ИНГРАД ПАО ао	2008-08-28	2020-03-27			
-Finance	OPTI	Optima Invest ao	ОптИнв ао	Оптима Инвест ОАО ао	2009-12-10	2012-12-28			
-Finance	OSFD	Ob.Sibirskiy Fond	ОбСибФ ао	Объединенный Сибирский Фонд (ОАО) ао	2009-09-10				
-Finance	PETR	Petrokommerzbank ao	Петр ао	Петрокоммерц КБ ОАО ао	2011-12-09	2015-06-11			
-Finance	PETR02	Petrokommerzbank 02 ao	Петр02 ао	Петрокоммерц КБ ОАО ао 02	2011-12-09				
-Finance	PETR03	Petrokommerzbank 03 ao	Петр03 ао	Петрокоммерц КБ ОАО ао 03	2011-12-09				
-Finance	PETR04	Petrokommerzbank 04 ao	Петр04 ао	Петрокоммерц КБ ОАО ао 04	2011-12-09				
-Finance	PETR05	Petrokommerzbank 05 ao	Петр05 ао	Петрокоммерц КБ ОАО ао 05	2011-12-09				
-Finance	PETR06	Petrokommerzbank 06 ao	Петр06 ао	Петрокоммерц КБ ОАО ао 06	2011-12-09				
-Finance	PRIN	Proektnie Investitsii	ПроектИ ао	ПРОЕКТНЫЕ ИНВЕСТИЦИИ (ОАО) ао	2009-12-28				
-Finance	PRMB	AKB Primorye	Приморье	АКБ Приморье ао	2011-05-03				
-Finance	PRMI	PROMINVEST ao	ПРОМИНВЕСТ	ПРОМИНВЕСТ ОАО ао	2012-03-05				
-Finance	PSBR	Promsvyazbank PAO ao	Промсвб ао	Промсвязьбанк ПАО ао	2012-10-10	2018-01-17			
-Finance	QIWI	QIWI PLC	iQIWI	QIWI PLC	2013-10-08				
-Finance	RAVN	Raven Property Group Limited	Raven	Raven Property Group Limited	2018-10-03	2022-06-28			
-Finance	RDRB	RosDor Bank ao	РДБанк ао	РоссийскийДорож Банк ПАО ао	2013-10-31				
-Finance	REBR	Region. bank razvitiya ao	РегБР ао	Регион.банк развития (ПАО) ао	2010-04-27	2015-12-29			
-Finance	RENI	Renaissance Insurance	Ренессанс	Ренессанс Страхование ао	2021-10-20				
-Finance	RGSS	Rosgosstrakh ao	РГС СК ао	Росгосстрах СК ПАО ао	2013-11-19				
-Finance	ROSB	ROSBANK	Росбанк ао	РОСБАНК ПАО ао	2006-01-30				
-Finance	RSTR	PIF IndexRTSStandard UKSber	ПИФИндРТС	ПИФИндексРТС Стандарт УКСбер	2011-11-21	2013-08-09			
-Finance	RU14AVAN8010	Avangard	Авангрд-ао	АКБ Авангард (ОАО)	2011-12-22				
-Finance	RU14MBSP7002	MBSP	МБСП	МБСП (ОАО) акции об.	2003-10-20				
-Finance	RUSI	RUSS-INVEST IC ao	ИКРУСС-ИНВ	РУСС-ИНВЕСТ ИК ПАО ао	2011-11-23				
-Finance	RVST	Public Joint-Stock Company ROSINVEST	ОАО РОСИНВЕСТ	Открытое акционерное общество РОСИНВЕСТ	2010-09-28				
-Finance	SBER	Sberbank	Сбербанк	Сбербанк России ПАО ао	2007-07-20			149816	530455
-Finance	SBERP	Sberbank (pref)	Сбербанк-п	Сбербанк России ПАО ап	2007-07-20			149816	530455
-Finance	SFIN	SFI ao	ЭсЭфАй ао	ЭсЭфАй ПАО ао	2015-12-04				
-Finance	SPBE	SPB Exchange	СПБ Биржа	СПБ Биржа ао	2021-11-19				
-Finance	SVCB	Sovcombank	Совкомбанк	Совкомбанк ао	2023-12-15			3690466	67317219
-Finance	T	IPJSC TCS Holding	ТКСХолд ао	ТКС Холдинг МКПАО ао	2024-11-27			3124277	51138388
-Finance	TAVR	Bank Tavricheskyi	Таврическ.	Банк Таврический(ОАО) -ао	2007-09-12	2015-04-13			
-Finance	TCBN	TransKreditBank	ТрКред ао	ОАО ТрансКредитБанк ао	2008-02-04	2013-11-07			
-Finance	TCSG	IPJSC TCS Holding	ТКСХолд ао	ТКС Холдинг МКПАО ао	2019-10-28	2024-11-27		3124277	51138388
-Finance	TFKF	TFK-Finance ao	ТФК-Финанс	ТФК-Финанс ао	2014-05-05	2016-03-10			
-Finance	TFKF-001D	TFK-Finance  ao 001D	ТФК-Ф ао01	ТФК-Финанс  ао 001D	2013-12-18	2015-01-26			
-Finance	TSKA	TSK-1 ao	ТСК-1 ао	ТСК-1 ОАО ао	2010-12-24	2012-12-28			
-Finance	UCSS	PAO OKS ao	ОКС ао	ПАО ОКС ао	2013-05-14				
-Finance	UCSS-001D	OAO OKS ao 001D	ОКС ао 01D	ОАО ОКС ао 001D	2013-03-21				
-Finance	UCSS-002D	OAO OKS ao 002D	ОКС-002Dао	ОАО ОКС 002D ао	2014-06-16	2014-09-01			
-Finance	UCSS-003D	PAO OKS ao 003D	ОКС-003Dао	ПАО ОКС ао 003D	2015-08-24	2015-09-01			
-Finance	URFD	UKORF ao	УКОРФ ао	УК Объед.резерв.фондов ПАО ао	2011-02-10	2017-06-29			
-Finance	USBN	BANK URALSIB ao	УралСиб ао	БАНК УРАЛСИБ ПАО ао	2011-12-14				
-Finance	VTBR	VTB	ВТБ ао	ао ПАО Банк ВТБ	2007-05-28			131613	6745788
-Finance	VZRZ	Vozrojdenie	Возрожд-ао	Банк Возрождение-ао	2005-01-11	2021-06-10			
-Finance	VZRZP	Vozrojdenie (pref)	Возрожд-п	Банк Возрождение - ап	2005-01-11	2021-06-10			
-Finance	WTCM	CMT	ЦМТ ао	Центр междун. торговлиПАО ао	2007-09-27				
-Finance	WTCMP	CMT (pref)	ЦМТ ап	Центр междун. торговлиПАО ап	2007-09-27				
-Finance	YKST	Strategia	Стратег ао	УК Стратегия ОАО ао	2009-02-09	2012-12-28			
-Finance	YRSL	Bank VVB ao	БанкВВБ ао	ПАО Банк ВВБ ао	2004-05-21	2016-01-18			
-Finance	ZAPD-004D	Zapadny Bank ao 004D	Запад ао04	Западный Банк ао 004D	2013-08-09	2014-07-21			
-Finance	ZAYM	Zaymer	Займер ао	Займер ао	2024-04-12				
+Financials	ABBN	Bank of Astana	БанкАстаны	АО Банк Астаны	2017-12-05	2018-09-27			
+Financials	ACKO	ASKO ao	АСКО ао	АСКО ПАО ао	2017-07-11				
+Financials	ALBK	Best Efforts Bank ao	БестЭфБ ао	Бест Эффортс Банк ПАО ао	2012-05-15	2021-10-11			
+Financials	ANGA	ANGA	Ангара ао	Ангара ИЦ ОАО ао	2007-05-15	2014-05-30			
+Financials	ARSA	UK Arsagera	Арсагера	УК Арсагера ПАО-ао	2008-04-07				
+Financials	AVAN	AKB AVANGARD	Авангрд-ао	АКБ АВАНГАРД ПАО ао	2012-07-09				
+Financials	BACT	Public Joint-Stock Company BiznesAktiv	ОАО БизнесАктив	Открытое акционерное общество БизнесАктив	2009-09-30	2012-12-28			
+Financials	BSPB	BSP	БСП ао	ПАО Банк Санкт-Петербург ао	2008-03-19			406173	5326593
+Financials	BSPBP	BSP ap	БСП ап	Банк Санкт-Петербург ап	2021-01-26			406173	5326593
+Financials	CARM	STG	СТГ	СТГ ао	2023-07-03				
+Financials	CBOM	MKB ao	МКБ ао	МКБ ПАО ао	2015-06-22			1342810	55528555
+Financials	CITB	KIT Finans Bank ao	КитФинБ ао	КИТ Финанс Инвест. Банк ОАО ао	2011-12-16	2014-05-08			
+Financials	DERZP	DERZHAVA pref	Держава ап	Держава ап	2020-10-09	2022-12-13			
+Financials	DIKO	DIK ao	ДИК ао	Дон.инвест.компания (ОАО) ао	2010-05-31	2012-12-28			
+Financials	DLVB	DalVostochny Bank	ДальВостБ	Дальневосточный банк ОАО	2000-08-07	2017-05-15			
+Financials	DLVBP	DalVostochny Bank p	ДальВостБп	Дальневосточный банк ОАО	2005-06-07	2017-05-15			
+Financials	DOMRF	DOM.RF	ДОМ.РФ	ПАО ДОМ.РФ	2025-11-20			916787	
+Financials	ELSI	Ligal Capital Investments ao	ЛигалКэп	Лигал Кэпитал Инвестментс ОАО	2011-11-18	2012-12-28			
+Financials	EMTI	Asset management technologies	ЭссетМен	Эссет менеджмент технолоджиз	2011-11-18	2012-12-28			
+Financials	EPLN	SAFMAR Fin.Invest. ao	САФМАР ао	САФМАР Фин.Инвестиции ПАО ао	2015-12-04	2017-12-29			
+Financials	EPLN-002D	Europlan 002D	Европлан2D	Европлан ПАО ао 002D	2016-11-28	2017-03-27			
+Financials	ERAV	Era Vodoleya	ЭраВодолея	Эра Водолея (инв.компания) ОАО	2010-08-03	2012-12-28			
+Financials	ERMK	Ermak-invest	ЕрмакИнв	Ермак-инвест ОАО ао	2009-07-14	2012-12-28			
+Financials	FLKO	FLK	ФЛК 01	ОАО Финанс-Лизинг	2004-05-18	2013-11-28			
+Financials	FSRV	FinServis	ФинСерв ао	ФинСервис (ОАО) ао	2009-09-30	2012-12-28			
+Financials	FTRE	FG FUTURE ao	БУДУЩЕЕ ао	Финансовая группа БУДУЩЕЕ ао	2016-10-20	2020-04-09			
+Financials	GAZC	Gazkon ao	ГАЗКОН-ао	ГАЗКОН (ПАО) ао	2011-09-28	2017-05-15			
+Financials	GAZC-002D	Gazkon ao 002D	ГАЗКОН-02D	ГАЗКОН (ОАО) ао 002D	2011-12-16	2017-05-15			
+Financials	GAZT	GAZ-Tek PAO ao	ГАЗ-Тек ао	ГАЗ-Тек ПАО ао	2012-01-26				
+Financials	GAZT-001D	GAZ-Tek OAO ao 001D	ГАЗ-Тек 1D	ГАЗ-Тек ОАО ао 001D	2012-01-26				
+Financials	GTLC	PAO GTL ao	ПАОДжиТиЭл	ПАО ДжиТиЭл ао	2013-02-22	2016-03-18			
+Financials	HMBO	Khanty-M bank Otkritie ao	ХМБОткр ао	ПАО Ханты-М банк Открытие ао	2015-04-01	2016-08-19			
+Financials	KUZB	Bank Kuzneckiy	КузнецкийБ	Банк Кузнецкий ПАО ао	2012-09-05				
+Financials	LEAS	Europlan	Европлан	ПАО «ЛК «Европлан»	2024-03-29				
+Financials	LINK	Link Holdings ao	Линк Холд	Линк Холдингс (ОАО) ао	2011-11-11	2017-05-15			
+Financials	MBNK	MTS Bank	МТС Банк	МТС-Банк ао	2024-04-26				
+Financials	MFBA	Moskovskaya Fond. Birja OAO ao	МФБ ао	Московская Фонд. Биржа ОАО ао	2011-04-07				
+Financials	MGKL	MGKL	МГКЛ	МГКЛ ао	2023-12-28				
+Financials	MMBM	BM-Bank	БМ-Банк	БМ-Банк акции об.	1994-12-28	2016-08-30			
+Financials	MNFD	MN-fond ao	МН-фонд ао	МН-фонд ПАО ао	2011-03-18	2019-03-18			
+Financials	MOEX	MoscowExchange	МосБиржа	ПАО Московская Биржа	2013-02-04			3632032	34129991
+Financials	MOBB	Moskovskii oblastnoi bank PAO	МосОблБанк	Московский областной банк ПАО	2012-07-20	2021-09-14			
+Financials	NBTR	NB TRAST ao	ТРАСТ ао	НБ ТРАСТ ОАО ао	2014-03-19	2015-03-20			
+Financials	NMOS	OTKRITIE FK Bank OAO ao	ОткрФКБ ао	ОАО ОТКРЫТИЕ ФК Банк ао	2011-04-19	2014-11-28			
+Financials	OFCB	OTKRITIE FK Bank PAO ao	ОткрФКБ ао	ПАО ОТКРЫТИЕ ФК Банк ао	2014-12-01	2017-12-01			
+Financials	OPIN	INGRAD	ИНГРАД ао	ИНГРАД ПАО ао	2008-08-28	2020-03-27			
+Financials	OPTI	Optima Invest ao	ОптИнв ао	Оптима Инвест ОАО ао	2009-12-10	2012-12-28			
+Financials	OSFD	Ob.Sibirskiy Fond	ОбСибФ ао	Объединенный Сибирский Фонд (ОАО) ао	2009-09-10				
+Financials	PETR	Petrokommerzbank ao	Петр ао	Петрокоммерц КБ ОАО ао	2011-12-09	2015-06-11			
+Financials	PETR02	Petrokommerzbank 02 ao	Петр02 ао	Петрокоммерц КБ ОАО ао 02	2011-12-09				
+Financials	PETR03	Petrokommerzbank 03 ao	Петр03 ао	Петрокоммерц КБ ОАО ао 03	2011-12-09				
+Financials	PETR04	Petrokommerzbank 04 ao	Петр04 ао	Петрокоммерц КБ ОАО ао 04	2011-12-09				
+Financials	PETR05	Petrokommerzbank 05 ao	Петр05 ао	Петрокоммерц КБ ОАО ао 05	2011-12-09				
+Financials	PETR06	Petrokommerzbank 06 ao	Петр06 ао	Петрокоммерц КБ ОАО ао 06	2011-12-09				
+Financials	PRIN	Proektnie Investitsii	ПроектИ ао	ПРОЕКТНЫЕ ИНВЕСТИЦИИ (ОАО) ао	2009-12-28				
+Financials	PRMB	AKB Primorye	Приморье	АКБ Приморье ао	2011-05-03				
+Financials	PRMI	PROMINVEST ao	ПРОМИНВЕСТ	ПРОМИНВЕСТ ОАО ао	2012-03-05				
+Financials	PSBR	Promsvyazbank PAO ao	Промсвб ао	Промсвязьбанк ПАО ао	2012-10-10	2018-01-17			
+Financials	QIWI	QIWI PLC	iQIWI	QIWI PLC	2013-10-08				
+Financials	RAVN	Raven Property Group Limited	Raven	Raven Property Group Limited	2018-10-03	2022-06-28			
+Financials	RDRB	RosDor Bank ao	РДБанк ао	РоссийскийДорож Банк ПАО ао	2013-10-31				
+Financials	REBR	Region. bank razvitiya ao	РегБР ао	Регион.банк развития (ПАО) ао	2010-04-27	2015-12-29			
+Financials	RENI	Renaissance Insurance	Ренессанс	Ренессанс Страхование ао	2021-10-20				
+Financials	RGSS	Rosgosstrakh ao	РГС СК ао	Росгосстрах СК ПАО ао	2013-11-19				
+Financials	ROSB	ROSBANK	Росбанк ао	РОСБАНК ПАО ао	2006-01-30				
+Financials	RSTR	PIF IndexRTSStandard UKSber	ПИФИндРТС	ПИФИндексРТС Стандарт УКСбер	2011-11-21	2013-08-09			
+Financials	RU14AVAN8010	Avangard	Авангрд-ао	АКБ Авангард (ОАО)	2011-12-22				
+Financials	RU14MBSP7002	MBSP	МБСП	МБСП (ОАО) акции об.	2003-10-20				
+Financials	RUSI	RUSS-INVEST IC ao	ИКРУСС-ИНВ	РУСС-ИНВЕСТ ИК ПАО ао	2011-11-23				
+Financials	RVST	Public Joint-Stock Company ROSINVEST	ОАО РОСИНВЕСТ	Открытое акционерное общество РОСИНВЕСТ	2010-09-28				
+Financials	SBER	Sberbank	Сбербанк	Сбербанк России ПАО ао	2007-07-20			149816	530455
+Financials	SBERP	Sberbank (pref)	Сбербанк-п	Сбербанк России ПАО ап	2007-07-20			149816	530455
+Financials	SFIN	SFI ao	ЭсЭфАй ао	ЭсЭфАй ПАО ао	2015-12-04				
+Financials	SPBE	SPB Exchange	СПБ Биржа	СПБ Биржа ао	2021-11-19				
+Financials	SVCB	Sovcombank	Совкомбанк	Совкомбанк ао	2023-12-15			3690466	67317219
+Financials	T	IPJSC TCS Holding	ТКСХолд ао	ТКС Холдинг МКПАО ао	2024-11-27			3124277	51138388
+Financials	TAVR	Bank Tavricheskyi	Таврическ.	Банк Таврический(ОАО) -ао	2007-09-12	2015-04-13			
+Financials	TCBN	TransKreditBank	ТрКред ао	ОАО ТрансКредитБанк ао	2008-02-04	2013-11-07			
+Financials	TCSG	IPJSC TCS Holding	ТКСХолд ао	ТКС Холдинг МКПАО ао	2019-10-28	2024-11-27		3124277	51138388
+Financials	TFKF	TFK-Finance ao	ТФК-Финанс	ТФК-Финанс ао	2014-05-05	2016-03-10			
+Financials	TFKF-001D	TFK-Finance  ao 001D	ТФК-Ф ао01	ТФК-Финанс  ао 001D	2013-12-18	2015-01-26			
+Financials	TSKA	TSK-1 ao	ТСК-1 ао	ТСК-1 ОАО ао	2010-12-24	2012-12-28			
+Financials	UCSS	PAO OKS ao	ОКС ао	ПАО ОКС ао	2013-05-14				
+Financials	UCSS-001D	OAO OKS ao 001D	ОКС ао 01D	ОАО ОКС ао 001D	2013-03-21				
+Financials	UCSS-002D	OAO OKS ao 002D	ОКС-002Dао	ОАО ОКС 002D ао	2014-06-16	2014-09-01			
+Financials	UCSS-003D	PAO OKS ao 003D	ОКС-003Dао	ПАО ОКС ао 003D	2015-08-24	2015-09-01			
+Financials	URFD	UKORF ao	УКОРФ ао	УК Объед.резерв.фондов ПАО ао	2011-02-10	2017-06-29			
+Financials	USBN	BANK URALSIB ao	УралСиб ао	БАНК УРАЛСИБ ПАО ао	2011-12-14				
+Financials	VTBR	VTB	ВТБ ао	ао ПАО Банк ВТБ	2007-05-28			131613	6745788
+Financials	VZRZ	Vozrojdenie	Возрожд-ао	Банк Возрождение-ао	2005-01-11	2021-06-10			
+Financials	VZRZP	Vozrojdenie (pref)	Возрожд-п	Банк Возрождение - ап	2005-01-11	2021-06-10			
+Financials	WTCM	CMT	ЦМТ ао	Центр междун. торговлиПАО ао	2007-09-27				
+Financials	WTCMP	CMT (pref)	ЦМТ ап	Центр междун. торговлиПАО ап	2007-09-27				
+Financials	YKST	Strategia	Стратег ао	УК Стратегия ОАО ао	2009-02-09	2012-12-28			
+Financials	YRSL	Bank VVB ao	БанкВВБ ао	ПАО Банк ВВБ ао	2004-05-21	2016-01-18			
+Financials	ZAPD-004D	Zapadny Bank ao 004D	Запад ао04	Западный Банк ао 004D	2013-08-09	2014-07-21			
+Financials	ZAYM	Zaymer	Займер ао	Займер ао	2024-04-12				
 Health Care	APTK	Apteki 366	Аптеки36и6	ПАО Аптечная сеть 366 ао	2005-12-21				
 Health Care	EM44	GDR UNITED MEDICAL GROUP EM44	EM44-гдр	ГДР ЕвроМедЦентр EM44	2021-07-15	2022-12-13			
 Health Care	FORTP	Fort OAO ap	Форт ап	Форт ОАО ап	2012-02-10	2017-04-13			
@@ -541,31 +541,31 @@ Industrials	ZIOP	Joint-Stock Company Machine-building plant ZiO-Podolsk	АО З�
 Industrials	ZMZN	ZMZ	ЗМЗ-ао	Заволжский мотор.з-д ПАО ао	2005-01-11	2018-12-14			
 Industrials	ZMZNP	ZMZ (pref)	ЗМЗ-ап	Заволжский мотор.завод ПАО ап	2005-01-11	2018-12-14			
 Industrials	ZVEZ	Zvezda ao	ЗВЕЗДА ао	ЗВЕЗДА ПАО ао	2011-12-16				
-Technology	ARMD	ARMADA	Армада	АРМАДА ПАО ао	2007-05-24	2015-05-21			
-Technology	ASTR	Astra Group	Астра ао	Группа Астра ао	2023-10-13				
-Technology	BAZA	GC BASIS	iБАЗИС	ГК БАЗИС	2025-12-10			11251435	
-Technology	BTBR	B2B-RTS	iВ2В-РТС	В2В-РТС	2026-04-17				
-Technology	CIAN	ADR Cian PLC ORD SHS	CIAN-адр	АДР Cian PLC ORD SHS	2021-11-05				
-Technology	DATA	Arenadata Group	Аренадата	Группа Аренадата	2024-10-01				
-Technology	DIAS	Diasoft	iДиасофт	Диасофт ао	2024-02-13				
-Technology	ELIB	ELSIB	ЭЛСИБ	Научно-производственное объединение ЭЛСИБ	2007-05-22				
-Technology	HEAD	IPJSC Headhunter	Хэдхантер	МКПАО Хэдхантер	2024-08-16				
-Technology	HHRU	ADR HeadHunter Group ORD SHS	HHRU-адр	АДР HeadHunter Group ORD SHS	2020-09-25	2024-09-27			
-Technology	IVAT	PJSC IVA	iИВА	ПАО ИВА ао	2024-06-04				
-Technology	MAIL	GDR VK Company Limited ORD SHS	VK-гдр	ГДР VK Company Limited ORD SHS	2020-07-02	2021-12-13			
-Technology	OZON	ADS Ozon Holdings PLC ORD SHS	OZON-адр	АДР Ozon Holdings PLC ORD SHS	2020-11-24				
-Technology	POSI	PJSC Positive Group	iПозитив	Группа Позитив ао	2021-12-17			2048197	76743941
-Technology	SFTL	GDR Noventiq Holdings ORD SHS	NVTQ-гдр	ГДР Noventiq Holdings ORD SHS	2021-11-01				
-Technology	SITR	SITRONICS ao	iСИТРОНИКС	СИТРОНИКС ОАО ао	2011-09-30	2013-11-22			
-Technology	SKYC	SkyComputing	СкайКо-ао	СкайКомпьютинг (ОАО) ао	2012-08-28	2017-03-01			
-Technology	SOFL	Softline	iСофтлайн	Софтлайн ао	2023-09-25				
-Technology	SOVT	Sovremen. innov. tehnologii	СвИнТх ао	ОАО Совр. инновац. технологии	2009-11-30	2011-12-23			
-Technology	UTII	Platforma UTINET.RU PAO ao	Ютинет.Ру	Платформа ЮТИНЕТ.РУ ПАО - ао	2011-06-23	2016-03-25			
-Technology	VERT	VERT	Вертикаль	ПО Вертикаль ОАО ао	2005-11-30	2014-05-30			
-Technology	VKCO	VK International Public JS Com	МКПАО ВК	Международная компания ПАО ВК	2020-07-02				
-Technology	VTLD	Vital ao	iВитал	Витал Девел.Корпорэйшн ОАО ао	2011-12-20	2013-10-25			
-Technology	YDEX	YANDEX	ЯНДЕКС	МКПАО ЯНДЕКС	2024-07-08			9744	3099107
-Technology	YNDX	PLLC Yandex N.V.	Yandex clA	PLLC Yandex N.V. class A shs	2014-06-04	2024-07-09		9744	3099107
+Information Technology	ARMD	ARMADA	Армада	АРМАДА ПАО ао	2007-05-24	2015-05-21			
+Information Technology	ASTR	Astra Group	Астра ао	Группа Астра ао	2023-10-13				
+Information Technology	BAZA	GC BASIS	iБАЗИС	ГК БАЗИС	2025-12-10			11251435	
+Information Technology	BTBR	B2B-RTS	iВ2В-РТС	В2В-РТС	2026-04-17				
+Information Technology	CIAN	ADR Cian PLC ORD SHS	CIAN-адр	АДР Cian PLC ORD SHS	2021-11-05				
+Information Technology	DATA	Arenadata Group	Аренадата	Группа Аренадата	2024-10-01				
+Information Technology	DIAS	Diasoft	iДиасофт	Диасофт ао	2024-02-13				
+Information Technology	ELIB	ELSIB	ЭЛСИБ	Научно-производственное объединение ЭЛСИБ	2007-05-22				
+Information Technology	HEAD	IPJSC Headhunter	Хэдхантер	МКПАО Хэдхантер	2024-08-16				
+Information Technology	HHRU	ADR HeadHunter Group ORD SHS	HHRU-адр	АДР HeadHunter Group ORD SHS	2020-09-25	2024-09-27			
+Information Technology	IVAT	PJSC IVA	iИВА	ПАО ИВА ао	2024-06-04				
+Information Technology	MAIL	GDR VK Company Limited ORD SHS	VK-гдр	ГДР VK Company Limited ORD SHS	2020-07-02	2021-12-13			
+Information Technology	OZON	ADS Ozon Holdings PLC ORD SHS	OZON-адр	АДР Ozon Holdings PLC ORD SHS	2020-11-24				
+Information Technology	POSI	PJSC Positive Group	iПозитив	Группа Позитив ао	2021-12-17			2048197	76743941
+Information Technology	SFTL	GDR Noventiq Holdings ORD SHS	NVTQ-гдр	ГДР Noventiq Holdings ORD SHS	2021-11-01				
+Information Technology	SITR	SITRONICS ao	iСИТРОНИКС	СИТРОНИКС ОАО ао	2011-09-30	2013-11-22			
+Information Technology	SKYC	SkyComputing	СкайКо-ао	СкайКомпьютинг (ОАО) ао	2012-08-28	2017-03-01			
+Information Technology	SOFL	Softline	iСофтлайн	Софтлайн ао	2023-09-25				
+Information Technology	SOVT	Sovremen. innov. tehnologii	СвИнТх ао	ОАО Совр. инновац. технологии	2009-11-30	2011-12-23			
+Information Technology	UTII	Platforma UTINET.RU PAO ao	Ютинет.Ру	Платформа ЮТИНЕТ.РУ ПАО - ао	2011-06-23	2016-03-25			
+Information Technology	VERT	VERT	Вертикаль	ПО Вертикаль ОАО ао	2005-11-30	2014-05-30			
+Information Technology	VKCO	VK International Public JS Com	МКПАО ВК	Международная компания ПАО ВК	2020-07-02				
+Information Technology	VTLD	Vital ao	iВитал	Витал Девел.Корпорэйшн ОАО ао	2011-12-20	2013-10-25			
+Information Technology	YDEX	YANDEX	ЯНДЕКС	МКПАО ЯНДЕКС	2024-07-08			9744	3099107
+Information Technology	YNDX	PLLC Yandex N.V.	Yandex clA	PLLC Yandex N.V. class A shs	2014-06-04	2024-07-09		9744	3099107
 Metals and Mining	AGRE	AGAVA-Resurs ao	АГАВА-Рес	АГАВА-Ресурс ОАО ао	2010-12-24	2012-12-28			
 Metals and Mining	ALRS	ALROSA ao	АЛРОСА ао	АЛРОСА ПАО ао	2011-11-29			147338	5285332
 Metals and Mining	ALNU	ALROSA-Nurba ao	АЛРОСА-Нюр	АЛРОСА-Нюрба ПАО ао	2011-12-08	2021-12-24			
