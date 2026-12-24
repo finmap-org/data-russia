@@ -18,7 +18,7 @@ Moscow Exchange	subfederal_bond		subfederal_bond				rgb(123, 104, 238)
 Moscow Exchange	Conglomerate		Холдинги				rgb(160,98,49)		
 Moscow Exchange	Real Estate		Строительство				rgb(106,86,137)		
 Moscow Exchange	Consumer		Потребительский сектор				rgb(102,77,80)		
-Moscow Exchange	Utilities		Электроэнергетика				rgb(96,98,106)		
+Moscow Exchange	Utilities		Коммунальные услуги				rgb(96,98,106)		
 Moscow Exchange	Telecommunications		Телекоммуникации				rgb(106,228,127)		
 Moscow Exchange	Transportation		Транспорт				rgb(54,104,114)		
 Moscow Exchange	Health Care		Здравоохранение				rgb(163,90,253)		
@@ -28,7 +28,7 @@ Moscow Exchange	Foreign Companies		Foreign Companies				rgb(32, 178, 170)
 Moscow Exchange	Chemicals and Pertochemicals		Химия и нефтехимия				rgb(54,114,64)		
 Moscow Exchange	Metals and Mining		Металлы и добыча				rgb(199,131,37)		
 Moscow Exchange	Finance		Финансы				rgb(139,54,62)		
-Moscow Exchange	Energy (Oil, Gas, Coal)		Энергоресурсы (Нефть, газ, уголь)				rgb(44,129,146)		
+Moscow Exchange	Oil, Gas and Coal		Нефть, газ и уголь				rgb(44,129,146)		
 Moscow Exchange	exchange_ppif		exchange_ppif				rgb(218, 112, 214)		
 Chemicals and Pertochemicals	AKRN	Acron	Акрон	Акрон ПАО ао	2006-10-11			291370	18840493
 Chemicals and Pertochemicals	AZKM	Azot	Азот ао	КОАО Азот ао	2008-08-28	2012-12-25			
@@ -287,55 +287,55 @@ Utilities	YKEN	YakutskEnergo	Якутскэнрг	АК Якутскэнерго 
 Utilities	YKENP	YakutskEnergo ap	Якутскэн-п	АК Якутскэнерго (ПАО) ап	2008-07-17				
 Utilities	YRSB	TNS energo Yaroslavl ao	ТНСэнЯр	ТНС энерго Ярославль ПАО ао	2005-08-29				
 Utilities	YRSBP	TNS energo Yaroslavl (pref)	ТНСэнЯр-п	ТНС энерго Ярославль ПАО ап	2005-08-29				
-Energy (Oil, Gas, Coal)	BANE	Bashneft ANK ao	Башнефт ао	Башнефть АНК ао	2011-11-18			180383	24271834
-Energy (Oil, Gas, Coal)	BANE-001D	Bashneft ANK 001D ao	Башнефт1ао	Башнефть-001D АНК ао	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BANE-002D	Bashneft ANK 002D ao	Башнефт2ао	Башнефть-002D АНК ао	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BANE-004D	Bashneft ANK 004D ao	Башнефт4ао	Башнефть-004D АНК ао	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BANE-005D	Bashneft ANK 005D ao	Башнефт5ао	Башнефть-005D АНК ао	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BANEP	Bashneft ANK ap	Башнефт ап	Башнефть АНК ап	2011-11-18			180383	24271834
-Energy (Oil, Gas, Coal)	BANEP-001D	Bashneft ANK 001D ap	Башнефт1ап	Башнефть 001D АНК ап	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BANEP-002D	Bashneft ANK 002D ap	Башнефт2ап	Башнефть 002D АНК ап	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BANEP-003D	Bashneft ANK 003D ap	Башнефт3ап	Башнефть 003D АНК ап	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BANEP-004D	Bashneft ANK 004D ap	Башнефт4ап	Башнефть 004D АНК ап	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BANEP-005D	Bashneft ANK 005D ap	Башнефт5ап	Башнефть 005D АНК ап	2012-11-22			180383	24271834
-Energy (Oil, Gas, Coal)	BEGY	Bashkirenergo	БашЭнрг ао	Башкирэнерго ОАО ао	2008-08-28	2012-10-05			
-Energy (Oil, Gas, Coal)	BEGYP	Bashkirenergo ap	БашЭнрг ап	Башкирэнерго ОАО ап	2011-10-20	2012-10-05			
-Energy (Oil, Gas, Coal)	BLNG	Belon ao	Белон ао	Белон ОАО ао	2009-01-16				
-Energy (Oil, Gas, Coal)	CHGZ	RN-Western Siberia ao	РН-ЗапСиб	РН-Западная Сибирь ПАО ао	2011-12-14				
-Energy (Oil, Gas, Coal)	EUTR	EvroTrans	ЕвроТранс	ЕвроТранс ао	2023-11-21				
-Energy (Oil, Gas, Coal)	GAZP	Gazprom	ГАЗПРОМ ао	Газпром (ПАО) ао	2006-01-23			44754	320489
-Energy (Oil, Gas, Coal)	GAZS	Gaz-servis ao	ГАЗ-сервис	ГАЗ-сервис (ПАО) ао	2011-09-28	2017-05-15			
-Energy (Oil, Gas, Coal)	GAZS-002D	Gaz-servis ao 002D	ГАЗсервис2	ГАЗ-сервис (ОАО) ао 002D	2011-12-16	2017-05-15			
-Energy (Oil, Gas, Coal)	JNOS	Slavneft-JANOS	Славн-ЯНОС	Славнефть-ЯНОС (ПАО) ао	2008-10-14				
-Energy (Oil, Gas, Coal)	JNOSP	Slavneft-JANOS (pref)	Слав-ЯНОСп	Славнефть-ЯНОС (ПАО) ап	2010-07-22				
-Energy (Oil, Gas, Coal)	KBTK	Kuzbas.Topl. Kompaniya ao	КузбТК ао	Кузбас.Топл.Комп. ПАО ао	2010-05-11	2021-06-21			
-Energy (Oil, Gas, Coal)	KRKN	Saratovskiy NPZ ao	СаратНПЗ	Саратовский НПЗ ПАО ао	2011-12-08				
-Energy (Oil, Gas, Coal)	KRKNP	Saratovskiy NPZ ap	СаратНПЗ-п	Саратовский НПЗ ПАО ап	2011-12-08				
-Energy (Oil, Gas, Coal)	LKOH	LUKOIL	ЛУКОЙЛ	НК ЛУКОЙЛ (ПАО) - ао	2003-08-20			59354	1027881
-Energy (Oil, Gas, Coal)	MFGS	Megion	Мегион-ао	ао Славнефть-Мегионнефтегаз	2005-01-11				
-Energy (Oil, Gas, Coal)	MFGSP	Megion (pref)	Мегион-ап	ап Мегионнефтегаз	2005-01-11				
-Energy (Oil, Gas, Coal)	MNPZ	Gazpromneft-MNPZ	ГазпрМНПЗ	Газпромнефть-МНПЗ ОАО ао	2008-12-12	2014-11-14			
-Energy (Oil, Gas, Coal)	NVTK	NOVATEK	Новатэк ао	ПАО НОВАТЭК ао	2006-08-18			172027	7194788
-Energy (Oil, Gas, Coal)	NZGZ	Nizhnevartovskneftegaz	НижНФГЗ ао	Нижневартовскнефтегаз ао	2008-10-14				
-Energy (Oil, Gas, Coal)	RNFT	RussNeft NK	РуссНфт ао	РуссНефть НК ПАО ао	2016-11-18				
-Energy (Oil, Gas, Coal)	RNHS	RN Holding ao	РН Холд ао	РН Холдинг ОАО ао	2013-10-28	2014-08-15			
-Energy (Oil, Gas, Coal)	RNHSP	RN Holding ap	РН Холд ап	РН Холдинг ОАО ап	2013-10-28	2014-08-15			
-Energy (Oil, Gas, Coal)	ROSN	Rosneft	Роснефть	ПАО НК Роснефть	2006-07-19			139770	1313566
-Energy (Oil, Gas, Coal)	RTGZ	Gazprom gazorasp. Rostov ao	ГР Ростов	Газпром газорасп Р-н-Д ПАО ао	2012-11-07				
-Energy (Oil, Gas, Coal)	SIBN	Gazprom neft	Газпрнефть	Газпром нефть ПАО ао	2003-07-10			121955	1521568
-Energy (Oil, Gas, Coal)	SKRN	SUEK-Krasnoyarsk	СУЭК-Красн	СУЭК-Красноярск ОАО ао	2009-12-18	2013-03-29			
-Energy (Oil, Gas, Coal)	SNGS	Surgut	Сургнфгз	Сургутнефтегаз ПАО акции об.	2005-01-11			143564	9255146
-Energy (Oil, Gas, Coal)	SNGSP	Surgut-pref	Сургнфгз-п	Сургутнефтегаз ПАО ап	2005-01-11			143564	9255146
-Energy (Oil, Gas, Coal)	SNOS	Gazprom neftehim Salavat ao	ГПНХСал ао	Газпром нефтехим Салават  ОАО	2010-04-06	2014-05-30		319497	29565530
-Energy (Oil, Gas, Coal)	TATN	Tatneft-3	Татнфт 3ао	ПАО Татнефть ао	2005-01-11			145661	11239667
-Energy (Oil, Gas, Coal)	TATNP	Tatneft (pref)	Татнфт 3ап	ПАО Татнефть ап 3 вып.	2005-01-11			145661	11239667
-Energy (Oil, Gas, Coal)	TNBP	RN Holding ao	РН Холд ао	РН Холдинг ОАО ао	2010-12-06	2013-10-25			
-Energy (Oil, Gas, Coal)	TNBPP	RN Holding ap	РН Холд ап	РН Холдинг ОАО ап	2010-12-06	2013-10-25			
-Energy (Oil, Gas, Coal)	TRNFP	Transneft (pref)	Транснф ап	Транснефть ПАО акц.пр.	2008-01-14			147540	5707669
-Energy (Oil, Gas, Coal)	UKUZ	Uzhnyi Kuzbass	ЮжКузб. ао	Южный Кузбасс ПАО ао	2008-08-28				
-Energy (Oil, Gas, Coal)	VJGZ	Vareganneftegaz ao	Варьеган	ННК-Варьеганнефтегаз ПАО ао	2011-12-14				
-Energy (Oil, Gas, Coal)	VJGZP	Vareganneftegaz ap	Варьеган-п	ННК-Варьеганнефтегаз ПАО ап	2011-12-14				
-Energy (Oil, Gas, Coal)	YAKG	YaTEK ao	ЯТЭК ао	Якутская топл.-энерг. комп. ао	2011-12-09				
+Oil, Gas and Coal	BANE	Bashneft ANK ao	Башнефт ао	Башнефть АНК ао	2011-11-18			180383	24271834
+Oil, Gas and Coal	BANE-001D	Bashneft ANK 001D ao	Башнефт1ао	Башнефть-001D АНК ао	2012-11-22			180383	24271834
+Oil, Gas and Coal	BANE-002D	Bashneft ANK 002D ao	Башнефт2ао	Башнефть-002D АНК ао	2012-11-22			180383	24271834
+Oil, Gas and Coal	BANE-004D	Bashneft ANK 004D ao	Башнефт4ао	Башнефть-004D АНК ао	2012-11-22			180383	24271834
+Oil, Gas and Coal	BANE-005D	Bashneft ANK 005D ao	Башнефт5ао	Башнефть-005D АНК ао	2012-11-22			180383	24271834
+Oil, Gas and Coal	BANEP	Bashneft ANK ap	Башнефт ап	Башнефть АНК ап	2011-11-18			180383	24271834
+Oil, Gas and Coal	BANEP-001D	Bashneft ANK 001D ap	Башнефт1ап	Башнефть 001D АНК ап	2012-11-22			180383	24271834
+Oil, Gas and Coal	BANEP-002D	Bashneft ANK 002D ap	Башнефт2ап	Башнефть 002D АНК ап	2012-11-22			180383	24271834
+Oil, Gas and Coal	BANEP-003D	Bashneft ANK 003D ap	Башнефт3ап	Башнефть 003D АНК ап	2012-11-22			180383	24271834
+Oil, Gas and Coal	BANEP-004D	Bashneft ANK 004D ap	Башнефт4ап	Башнефть 004D АНК ап	2012-11-22			180383	24271834
+Oil, Gas and Coal	BANEP-005D	Bashneft ANK 005D ap	Башнефт5ап	Башнефть 005D АНК ап	2012-11-22			180383	24271834
+Oil, Gas and Coal	BEGY	Bashkirenergo	БашЭнрг ао	Башкирэнерго ОАО ао	2008-08-28	2012-10-05			
+Oil, Gas and Coal	BEGYP	Bashkirenergo ap	БашЭнрг ап	Башкирэнерго ОАО ап	2011-10-20	2012-10-05			
+Oil, Gas and Coal	BLNG	Belon ao	Белон ао	Белон ОАО ао	2009-01-16				
+Oil, Gas and Coal	CHGZ	RN-Western Siberia ao	РН-ЗапСиб	РН-Западная Сибирь ПАО ао	2011-12-14				
+Oil, Gas and Coal	EUTR	EvroTrans	ЕвроТранс	ЕвроТранс ао	2023-11-21				
+Oil, Gas and Coal	GAZP	Gazprom	ГАЗПРОМ ао	Газпром (ПАО) ао	2006-01-23			44754	320489
+Oil, Gas and Coal	GAZS	Gaz-servis ao	ГАЗ-сервис	ГАЗ-сервис (ПАО) ао	2011-09-28	2017-05-15			
+Oil, Gas and Coal	GAZS-002D	Gaz-servis ao 002D	ГАЗсервис2	ГАЗ-сервис (ОАО) ао 002D	2011-12-16	2017-05-15			
+Oil, Gas and Coal	JNOS	Slavneft-JANOS	Славн-ЯНОС	Славнефть-ЯНОС (ПАО) ао	2008-10-14				
+Oil, Gas and Coal	JNOSP	Slavneft-JANOS (pref)	Слав-ЯНОСп	Славнефть-ЯНОС (ПАО) ап	2010-07-22				
+Oil, Gas and Coal	KBTK	Kuzbas.Topl. Kompaniya ao	КузбТК ао	Кузбас.Топл.Комп. ПАО ао	2010-05-11	2021-06-21			
+Oil, Gas and Coal	KRKN	Saratovskiy NPZ ao	СаратНПЗ	Саратовский НПЗ ПАО ао	2011-12-08				
+Oil, Gas and Coal	KRKNP	Saratovskiy NPZ ap	СаратНПЗ-п	Саратовский НПЗ ПАО ап	2011-12-08				
+Oil, Gas and Coal	LKOH	LUKOIL	ЛУКОЙЛ	НК ЛУКОЙЛ (ПАО) - ао	2003-08-20			59354	1027881
+Oil, Gas and Coal	MFGS	Megion	Мегион-ао	ао Славнефть-Мегионнефтегаз	2005-01-11				
+Oil, Gas and Coal	MFGSP	Megion (pref)	Мегион-ап	ап Мегионнефтегаз	2005-01-11				
+Oil, Gas and Coal	MNPZ	Gazpromneft-MNPZ	ГазпрМНПЗ	Газпромнефть-МНПЗ ОАО ао	2008-12-12	2014-11-14			
+Oil, Gas and Coal	NVTK	NOVATEK	Новатэк ао	ПАО НОВАТЭК ао	2006-08-18			172027	7194788
+Oil, Gas and Coal	NZGZ	Nizhnevartovskneftegaz	НижНФГЗ ао	Нижневартовскнефтегаз ао	2008-10-14				
+Oil, Gas and Coal	RNFT	RussNeft NK	РуссНфт ао	РуссНефть НК ПАО ао	2016-11-18				
+Oil, Gas and Coal	RNHS	RN Holding ao	РН Холд ао	РН Холдинг ОАО ао	2013-10-28	2014-08-15			
+Oil, Gas and Coal	RNHSP	RN Holding ap	РН Холд ап	РН Холдинг ОАО ап	2013-10-28	2014-08-15			
+Oil, Gas and Coal	ROSN	Rosneft	Роснефть	ПАО НК Роснефть	2006-07-19			139770	1313566
+Oil, Gas and Coal	RTGZ	Gazprom gazorasp. Rostov ao	ГР Ростов	Газпром газорасп Р-н-Д ПАО ао	2012-11-07				
+Oil, Gas and Coal	SIBN	Gazprom neft	Газпрнефть	Газпром нефть ПАО ао	2003-07-10			121955	1521568
+Oil, Gas and Coal	SKRN	SUEK-Krasnoyarsk	СУЭК-Красн	СУЭК-Красноярск ОАО ао	2009-12-18	2013-03-29			
+Oil, Gas and Coal	SNGS	Surgut	Сургнфгз	Сургутнефтегаз ПАО акции об.	2005-01-11			143564	9255146
+Oil, Gas and Coal	SNGSP	Surgut-pref	Сургнфгз-п	Сургутнефтегаз ПАО ап	2005-01-11			143564	9255146
+Oil, Gas and Coal	SNOS	Gazprom neftehim Salavat ao	ГПНХСал ао	Газпром нефтехим Салават  ОАО	2010-04-06	2014-05-30		319497	29565530
+Oil, Gas and Coal	TATN	Tatneft-3	Татнфт 3ао	ПАО Татнефть ао	2005-01-11			145661	11239667
+Oil, Gas and Coal	TATNP	Tatneft (pref)	Татнфт 3ап	ПАО Татнефть ап 3 вып.	2005-01-11			145661	11239667
+Oil, Gas and Coal	TNBP	RN Holding ao	РН Холд ао	РН Холдинг ОАО ао	2010-12-06	2013-10-25			
+Oil, Gas and Coal	TNBPP	RN Holding ap	РН Холд ап	РН Холдинг ОАО ап	2010-12-06	2013-10-25			
+Oil, Gas and Coal	TRNFP	Transneft (pref)	Транснф ап	Транснефть ПАО акц.пр.	2008-01-14			147540	5707669
+Oil, Gas and Coal	UKUZ	Uzhnyi Kuzbass	ЮжКузб. ао	Южный Кузбасс ПАО ао	2008-08-28				
+Oil, Gas and Coal	VJGZ	Vareganneftegaz ao	Варьеган	ННК-Варьеганнефтегаз ПАО ао	2011-12-14				
+Oil, Gas and Coal	VJGZP	Vareganneftegaz ap	Варьеган-п	ННК-Варьеганнефтегаз ПАО ап	2011-12-14				
+Oil, Gas and Coal	YAKG	YaTEK ao	ЯТЭК ао	Якутская топл.-энерг. комп. ао	2011-12-09				
 Finance	ABBN	Bank of Astana	БанкАстаны	АО Банк Астаны	2017-12-05	2018-09-27			
 Finance	ACKO	ASKO ao	АСКО ао	АСКО ПАО ао	2017-07-11				
 Finance	ALBK	Best Efforts Bank ao	БестЭфБ ао	Бест Эффортс Банк ПАО ао	2012-05-15	2021-10-11			
