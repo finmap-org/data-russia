@@ -298,17 +298,17 @@ Oil, Gas and Coal	BANEP-002D	Bashneft ANK 002D ap	Башнефт2ап	Башне
 Oil, Gas and Coal	BANEP-003D	Bashneft ANK 003D ap	Башнефт3ап	Башнефть 003D АНК ап	2012-11-22			180383	24271834
 Oil, Gas and Coal	BANEP-004D	Bashneft ANK 004D ap	Башнефт4ап	Башнефть 004D АНК ап	2012-11-22			180383	24271834
 Oil, Gas and Coal	BANEP-005D	Bashneft ANK 005D ap	Башнефт5ап	Башнефть 005D АНК ап	2012-11-22			180383	24271834
-Oil, Gas and Coal	BEGY	Bashkirenergo	БашЭнрг ао	Башкирэнерго ОАО ао	2008-08-28	2012-10-05			
-Oil, Gas and Coal	BEGYP	Bashkirenergo ap	БашЭнрг ап	Башкирэнерго ОАО ап	2011-10-20	2012-10-05			
+Utilities	BEGY	Bashkirenergo	БашЭнрг ао	Башкирэнерго ОАО ао	2008-08-28	2012-10-05			
+Utilities	BEGYP	Bashkirenergo ap	БашЭнрг ап	Башкирэнерго ОАО ап	2011-10-20	2012-10-05			
 Oil, Gas and Coal	BLNG	Belon ao	Белон ао	Белон ОАО ао	2009-01-16				
 Oil, Gas and Coal	CHGZ	RN-Western Siberia ao	РН-ЗапСиб	РН-Западная Сибирь ПАО ао	2011-12-14				
 Oil, Gas and Coal	EUTR	EvroTrans	ЕвроТранс	ЕвроТранс ао	2023-11-21				
 Oil, Gas and Coal	GAZP	Gazprom	ГАЗПРОМ ао	Газпром (ПАО) ао	2006-01-23			44754	320489
-Oil, Gas and Coal	GAZS	Gaz-servis ao	ГАЗ-сервис	ГАЗ-сервис (ПАО) ао	2011-09-28	2017-05-15			
-Oil, Gas and Coal	GAZS-002D	Gaz-servis ao 002D	ГАЗсервис2	ГАЗ-сервис (ОАО) ао 002D	2011-12-16	2017-05-15			
+Financials	GAZS	Gaz-servis ao	ГАЗ-сервис	ГАЗ-сервис (ПАО) ао	2011-09-28	2017-05-15			
+Financials	GAZS-002D	Gaz-servis ao 002D	ГАЗсервис2	ГАЗ-сервис (ОАО) ао 002D	2011-12-16	2012-03-20			
 Oil, Gas and Coal	JNOS	Slavneft-JANOS	Славн-ЯНОС	Славнефть-ЯНОС (ПАО) ао	2008-10-14				
 Oil, Gas and Coal	JNOSP	Slavneft-JANOS (pref)	Слав-ЯНОСп	Славнефть-ЯНОС (ПАО) ап	2010-07-22				
-Oil, Gas and Coal	KBTK	Kuzbas.Topl. Kompaniya ao	КузбТК ао	Кузбас.Топл.Комп. ПАО ао	2010-05-11	2021-06-21			
+Oil, Gas and Coal	KBTK	Kuzbas.Topl. Kompaniya ao	КузбТК ао	Кузбас.Топл.Комп. ПАО ао	2010-05-11	2021-06-21		2414369	
 Oil, Gas and Coal	KRKN	Saratovskiy NPZ ao	СаратНПЗ	Саратовский НПЗ ПАО ао	2011-12-08				
 Oil, Gas and Coal	KRKNP	Saratovskiy NPZ ap	СаратНПЗ-п	Саратовский НПЗ ПАО ап	2011-12-08				
 Oil, Gas and Coal	LKOH	LUKOIL	ЛУКОЙЛ	НК ЛУКОЙЛ (ПАО) - ао	2003-08-20			59354	1027881
@@ -317,11 +317,11 @@ Oil, Gas and Coal	MFGSP	Megion (pref)	Мегион-ап	ап Мегионнеф�
 Oil, Gas and Coal	MNPZ	Gazpromneft-MNPZ	ГазпрМНПЗ	Газпромнефть-МНПЗ ОАО ао	2008-12-12	2014-11-14			
 Oil, Gas and Coal	NVTK	NOVATEK	Новатэк ао	ПАО НОВАТЭК ао	2006-08-18			172027	7194788
 Oil, Gas and Coal	NZGZ	Nizhnevartovskneftegaz	НижНФГЗ ао	Нижневартовскнефтегаз ао	2008-10-14				
-Oil, Gas and Coal	RNFT	RussNeft NK	РуссНфт ао	РуссНефть НК ПАО ао	2016-11-18				
+Oil, Gas and Coal	RNFT	RussNeft NK	РуссНфт ао	РуссНефть НК ПАО ао	2016-11-18			159970	24271755
 Oil, Gas and Coal	RNHS	RN Holding ao	РН Холд ао	РН Холдинг ОАО ао	2013-10-28	2014-08-15			
 Oil, Gas and Coal	RNHSP	RN Holding ap	РН Холд ап	РН Холдинг ОАО ап	2013-10-28	2014-08-15			
 Oil, Gas and Coal	ROSN	Rosneft	Роснефть	ПАО НК Роснефть	2006-07-19			139770	1313566
-Oil, Gas and Coal	RTGZ	Gazprom gazorasp. Rostov ao	ГР Ростов	Газпром газорасп Р-н-Д ПАО ао	2012-11-07				
+Utilities	RTGZ	Gazprom gazorasp. Rostov ao	ГР Ростов	Газпром газорасп Р-н-Д ПАО ао	2012-11-07				
 Oil, Gas and Coal	SIBN	Gazprom neft	Газпрнефть	Газпром нефть ПАО ао	2003-07-10			121955	1521568
 Oil, Gas and Coal	SKRN	SUEK-Krasnoyarsk	СУЭК-Красн	СУЭК-Красноярск ОАО ао	2009-12-18	2013-03-29			
 Oil, Gas and Coal	SNGS	Surgut	Сургнфгз	Сургутнефтегаз ПАО акции об.	2005-01-11			143564	9255146
@@ -335,7 +335,7 @@ Oil, Gas and Coal	TRNFP	Transneft (pref)	Транснф ап	Транснефт�
 Oil, Gas and Coal	UKUZ	Uzhnyi Kuzbass	ЮжКузб. ао	Южный Кузбасс ПАО ао	2008-08-28				
 Oil, Gas and Coal	VJGZ	Vareganneftegaz ao	Варьеган	ННК-Варьеганнефтегаз ПАО ао	2011-12-14				
 Oil, Gas and Coal	VJGZP	Vareganneftegaz ap	Варьеган-п	ННК-Варьеганнефтегаз ПАО ап	2011-12-14				
-Oil, Gas and Coal	YAKG	YaTEK ao	ЯТЭК ао	Якутская топл.-энерг. комп. ао	2011-12-09				
+Oil, Gas and Coal	YAKG	YaTEK ao	ЯТЭК ао	Якутская топл.-энерг. комп. ао	2011-12-09			6476955	
 Financials	ABBN	Bank of Astana	БанкАстаны	АО Банк Астаны	2017-12-05	2018-09-27			
 Financials	ACKO	ASKO ao	АСКО ао	АСКО ПАО ао	2017-07-11				
 Financials	ALBK	Best Efforts Bank ao	БестЭфБ ао	Бест Эффортс Банк ПАО ао	2012-05-15	2021-10-11			
