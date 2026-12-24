@@ -60,12 +60,12 @@ Conglomerate	ENPL	GDR En+Group ORD SHS	ENPL-гдр	ГДР МКПАО ЭН+ ГР�
 Conglomerate	GRNT	CityInnovativeTechnologies ao	ГИТ ао	ГородскиеИнновацТехнологии ао	2015-10-21	2019-08-13			
 Real Estate	APRI	APRI	АПРИ	АПРИ	2024-07-30				
 Real Estate	ETLN	GDR ETALON GROUP PLC ORD SHS	ETLN-гдр	ГДР ETALON GROUP PLC ORD SHS	2020-02-03				
-Real Estate	GLRX	GloraX	ГЛОРАКС	ПАО ГЛОРАКС	2025-10-31				
+Real Estate	GLRX	GloraX	ГЛОРАКС	ПАО ГЛОРАКС	2025-10-31			8976182	
 Real Estate	HALS	SG-Development ao	СГ-Девел	ПАО СГ-Девелопмент	2005-05-27	2021-05-17			
 Real Estate	IDVP	PAO INVEST-DEVELOPMENT	Инв-Девел	ПАО ИНВЕСТ-ДЕВЕЛОПМЕНТ - ао	2015-03-06	2020-06-18			
 Real Estate	IGIP	Joint-Stock Company Institut Gipropros	АО Институт ГИПРОПРОС	Акционерное общество Институт ГИПРОПРОС	2012-06-25	2012-12-28			
 Real Estate	INGR	INGRAD	ИНГРАД ао	ИНГРАД ПАО ао	2020-03-30	2025-06-18			
-Real Estate	KFBA	INGRAD	ИНГРАД ао	ИНГРАД ПАО ао	2025-06-19				
+Real Estate	KFBA	INGRAD	ИНГРАД ао	ИНГРАД ПАО ао	2025-06-19			2164340	26015695
 Real Estate	KDSK	Kamskiy domostr. kombinat ao	КамскДК ао	Камский домостр.комбинат ОАОао	2011-03-09	2012-12-28			
 Real Estate	LSRG	LSR	ЛСР ао	Группа ЛСР ПАО ао	2007-11-09				
 Real Estate	MERF	Meridian ao	МЕРИДИАН	МЕРИДИАН ПАО ао	2008-11-26	2020-02-27			
@@ -91,7 +91,7 @@ Consumer	DSKY	Detsky mir	ДетскийМир	ПАО Детский мир	2017-
 Consumer	EVCO	EVC ао	iЕВК ао	Европ.Вещател.Компания ОАО ао	2012-04-16	2014-02-21			
 Consumer	FIVE	GDR X5 RetailGroup N.V.ORD SHS	FIVE-гдр	ГДР X5 RetailGroup N.V.ORD SHS	2018-02-01				
 Consumer	FIXP	GDR FixPrice Group PLC ORD SHS	FIXP-гдр	ГДР FixPrice Group PLC ORD SHS	2021-03-10				
-Consumer	FIXR	Fix Price PJSC	Фикс Прайс	ПАО Фикс Прайс	2025-07-09				
+Consumer	FIXR	Fix Price PJSC	Фикс Прайс	ПАО Фикс Прайс	2025-07-09			3068208	66222373
 Consumer	GCHE	Cherkizovo Group ao	ЧеркизГ-ао	Группа Черкизово ПАО-ао	2008-04-08			150267	42525678
 Consumer	GTPR	GlavTorgProdukt ao	ГлТоргПрод	ГлавТоргПродукт ОАО ао	2012-10-22	2016-10-11			
 Consumer	GUMM	GUM	ГУМ	ао ГУМ	1997-08-15	2015-10-26			
@@ -352,7 +352,7 @@ Finance	DERZP	DERZHAVA pref	Держава ап	Держава ап	2020-10-09	2
 Finance	DIKO	DIK ao	ДИК ао	Дон.инвест.компания (ОАО) ао	2010-05-31	2012-12-28			
 Finance	DLVB	DalVostochny Bank	ДальВостБ	Дальневосточный банк ОАО	2000-08-07	2017-05-15			
 Finance	DLVBP	DalVostochny Bank p	ДальВостБп	Дальневосточный банк ОАО	2005-06-07	2017-05-15			
-Finance	DOMRF	DOM.RF	ДОМ.РФ	ПАО ДОМ.РФ	2025-11-20				
+Finance	DOMRF	DOM.RF	ДОМ.РФ	ПАО ДОМ.РФ	2025-11-20			916787	
 Finance	ELSI	Ligal Capital Investments ao	ЛигалКэп	Лигал Кэпитал Инвестментс ОАО	2011-11-18	2012-12-28			
 Finance	EMTI	Asset management technologies	ЭссетМен	Эссет менеджмент технолоджиз	2011-11-18	2012-12-28			
 Finance	EPLN	SAFMAR Fin.Invest. ao	САФМАР ао	САФМАР Фин.Инвестиции ПАО ао	2015-12-04	2017-12-29			
@@ -543,7 +543,7 @@ Industrials	ZMZNP	ZMZ (pref)	ЗМЗ-ап	Заволжский мотор.зав�
 Industrials	ZVEZ	Zvezda ao	ЗВЕЗДА ао	ЗВЕЗДА ПАО ао	2011-12-16				
 Technology	ARMD	ARMADA	Армада	АРМАДА ПАО ао	2007-05-24	2015-05-21			
 Technology	ASTR	Astra Group	Астра ао	Группа Астра ао	2023-10-13				
-Technology	BAZA	GC BASIS	iБАЗИС	ГК БАЗИС	2025-12-10				
+Technology	BAZA	GC BASIS	iБАЗИС	ГК БАЗИС	2025-12-10			11251435	
 Technology	BTBR	B2B-RTS	iВ2В-РТС	В2В-РТС	2026-04-17				
 Technology	CIAN	ADR Cian PLC ORD SHS	CIAN-адр	АДР Cian PLC ORD SHS	2021-11-05				
 Technology	DATA	Arenadata Group	Аренадата	Группа Аренадата	2024-10-01				
@@ -575,7 +575,7 @@ Metals and Mining	CHMF	Severstal - ao	СевСт-ао	Северсталь (ПА
 Metals and Mining	CHMK	CMK	ЧМК ао	ЧМК ПАО ао	2008-12-12				
 Metals and Mining	CHZN	Chelabinskyi cinkovyi zavod	ЧЦЗ ао	Челябинский цинк. завод ао	2008-02-14	2018-10-09			
 Metals and Mining	ELTZ	Elektrotsink ao	Электрцинк	Электроцинк ПАО ао	2008-10-14				
-Metals and Mining	EVRZ	EVRAZ	ЕВРАЗ	ПАО ЕВРАЗ	2026-05-19				
+Metals and Mining	EVRZ	EVRAZ	ЕВРАЗ	ПАО ЕВРАЗ	2026-05-19			77382	4847303
 Metals and Mining	GMKN	NorNickel GMK	ГМКНорНик	ГМК Нор.Никель ПАО ао	2006-12-26			73395	7183054
 Metals and Mining	IGST	Izhstal 2ao	Ижсталь2ао	Ижсталь ПАО ао 2в.	2011-12-08				
 Metals and Mining	IGST03	Izhstal 3ao	Ижсталь3ао	Ижсталь ОАО ао 3в.	2011-12-08	2016-11-03			
