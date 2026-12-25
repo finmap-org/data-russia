@@ -150,7 +150,7 @@ Utilities	CLSBP	Chelyab Energo Sbyt ap	ЧелябЭС ап	Челябэнерг�
 Utilities	DASB	Dagestan energosbyt. company	ДагСб ао	ао Дагестанская энергосб.комп.	2006-01-12	2020-09-04			
 Utilities	DVEC	DEC	ДЭК ао	ДЭК ПАО ао	2007-12-13				
 Utilities	EONR	E.ON Russia	Э.ОНРоссия	Э.ОН Россия ОАО ао	2007-05-24	2016-06-30			
-Utilities	ELFV	El5-Ener	ЭЛ5Энер ао	ЭЛ5-Энерго ПАО	2014-12-01				
+Utilities	ELFV	El5-Ener	ЭЛ5Энер ао	ЭЛ5-Энерго ПАО	2023-03-29				
 Utilities	ENRU	El5-Ener	ЭЛ5Энер ао	ЭЛ5-Энерго ПАО	2014-12-01	2023-03-28			
 Utilities	FEES	FGC ROSSETI	Россети	ФСК - Россети ПАО	2008-07-16			2040314	26006281
 Utilities	HYDR	RusGidro	РусГидро	ПАО РусГидро	2008-05-22			7936979	18599622
@@ -181,8 +181,8 @@ Utilities	KRSBP	Krashojarskenergosbyt pref.	Красэсб ап	Краснояр
 Utilities	KRSG	KrasnGES	КраснГЭС	Красноярская ГЭС(ПАО) ао	2004-02-04	2017-06-19			
 Utilities	KUBE	Rosseti Kuban	РСетКубань	Россети Кубань ПАО	2003-09-30				
 Utilities	KUBE-003D	KubanEnrg-003D	Кубанэнр3D	Кубаньэнерго ОАО 003D	2012-11-21				
-Utilities	KUSB	Kurskregionenergosby ao	КурскЭнСб	Курскрегионэнергосбыт ОАО ао	2005-08-25	2012-05-24			
-Utilities	KUSBP	Kurskregionenergosby (pref)	КурскЭнС-п	Курскрегионэнергосбыт ОАО ап	2005-08-25	2014-05-24			
+Utilities	KUSB	Kurskregionenergosby ao	КурскЭнСб	Курскрегионэнергосбыт ОАО ао	2005-08-25	2012-05-18			
+Utilities	KUSBP	Kurskregionenergosby (pref)	КурскЭнС-п	Курскрегионэнергосбыт ОАО ап	2005-08-25	2012-05-18			
 Utilities	KRGE	Kurganenergo ao	КурганЭн	Курганэнерго ОАО ао	2011-12-08	2013-03-29			
 Utilities	KRGEP	Kurganenergo ap	КурганЭн-п	Курганэнерго ОАО ап	2011-12-08	2013-03-29			
 Utilities	KZBE	KuzbassEnergo	Кузбасэнрг	Кузбасэнерго(ОАО)-ао	2008-05-13	2016-01-19			
@@ -242,8 +242,8 @@ Utilities	SAGOP	SamaraEnergo(pref)	СамарЭн-ап	Самараэнерго 
 Utilities	SARE	SaratovEnergo ao	СаратЭн-ао	Саратовэнерго(ПАО)-ао	2011-11-24				
 Utilities	SAREP	SaratovEnergo (pref)	СаратЭн-ап	Саратовэнерго(ПАО)-ап	2011-11-24				
 Utilities	SLEN	Sakhalinenergo ao	Сахэнер ао	ПАО Сахалинэнерго ао	2017-02-06				
-Utilities	SMSB	Smolenskenergosbyt  ao	СмолЭнСб	Смоленскэнергосбыт ОАО ао	2005-08-16				
-Utilities	SMSBP	Smolenskenergosbyt  (pref)	СмолЭнСб-п	Смоленскэнергосбыт ОАО ап	2005-08-16				
+Utilities	SMSB	Smolenskenergosbyt  ao	СмолЭнСб	Смоленскэнергосбыт ОАО ао	2005-08-16	2012-05-18			
+Utilities	SMSBP	Smolenskenergosbyt  (pref)	СмолЭнСб-п	Смоленскэнергосбыт ОАО ап	2005-08-16	2012-05-17			
 Utilities	STSB	StavropolEnergoSbyt	СтаврЭнСб	Ставрополэнергосбыт ПАО ао	2008-03-28				
 Utilities	STSBP	StavropolEnergoSbyt (pref)	СтаврЭнСбп	Ставрополэнергосбыт ПАО ап	2008-03-28				
 Utilities	SVSB	Sverdlov Energo Sbyt	СвердЭС ао	Свердловэнергосбыт ОАО ао	2006-12-21	2014-09-26			
@@ -263,7 +263,7 @@ Utilities	TGKK	TGK-11	ТГК-11	ао ОАО ТГК-11	2007-12-28			298835
 Utilities	ETGK	TGK-13	ТГК-13	ОАО Енисейская ТГК (ТГК-13)	2008-02-15	2012-10-05		886498	
 Utilities	TGKN	TGK-14	ТГК-14	ао ПАО ТГК-14	2007-01-25			1013686	
 Utilities	TGVK	Tulagorvodokanal ao	ТулаГВК ао	Тулагорводоканал ОАО ао	2011-12-16	2012-10-08			
-Utilities	TLSB	Tulaenergosby ao	ТулаЭнСб	Тулаэнергосбыт ОАО ао	2005-10-14				
+Utilities	TLSB	Tulaenergosby ao	ТулаЭнСб	Тулаэнергосбыт ОАО ао	2005-10-14	2012-05-18			
 Utilities	TNSE	PAO GK TNS energo ao	ТНСэнрг ао	ПАО ГК ТНС энерго ао	2015-06-17				
 Utilities	TORS	PAO Rosseti Tomsk ao	РСТомск ао	ао ПАО Россети Томск	2005-12-28				
 Utilities	TORSP	PAO Rosseti Tomsk ap	РСТомск ап	ап ПАО Россети Томск	2005-12-28				
@@ -273,7 +273,7 @@ Utilities	TVSB	TverEnergoSbyt	ТверЭнСб	Тверьэнергосбыт О
 Utilities	TVSBP	TverEnergoSbyt (pref)	ТверЭнСб-п	Тверьэнергосбыт ОАО ап	2005-08-09				
 Utilities	UDSB	Udmurt Energo Sbyt	УдмуртЭС	Удмурт.энергосбыт.комп ОАО	2005-10-07	2014-09-26			
 Utilities	UDSBP	Udmurt Energo Sbyt (pref)	УдмуртЭС-п	Удмурт.энергосбыт.компОАО-п	2005-10-07	2014-09-26			
-Utilities	UPRO	Unipro PAO ao	Юнипро ао	Юнипро ПАО ао	2007-05-24				
+Utilities	UPRO	Unipro PAO ao	Юнипро ао	Юнипро ПАО ао	2016-07-01				
 Utilities	VDSB	VEK ao	ВЭК 01 ао	Владимирэнергосбыт ПАО	2005-08-31	2020-03-18			
 Utilities	VGSB	Volgograd Energo Sbyt	ВолгЭнСб	Волгоград.энергосбыткомп ПАО	2005-09-16				
 Utilities	VGSBP	Volgograd Energo Sbyt (pref)	ВолгЭнСб-п	Волгоград.энергосбыткомп ПАО	2005-09-16				
