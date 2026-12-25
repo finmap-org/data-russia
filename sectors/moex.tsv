@@ -86,7 +86,7 @@ Consumer	AVAZP	AVTOVAZ pref.	АВТОВАЗ ап	АВТОВАЗ (ПАО) ап	20
 Consumer	BGDE	Bogorodskie delikatesy ao	Деликатесы	Богородские деликатесы ПАО ао	2012-10-22	2017-06-30			
 Consumer	BELU	NovaBev Group ao	НоваБев ао	НоваБев Групп ПАО ао	2007-11-20			880485	
 Consumer	DIXY	DIXY Group ao	ДИКСИ ао	ГК ДИКСИ ао	2007-05-22	2018-06-27			
-Consumer	DMOB	ADR Delimobil Holding ORD SHS	DMOB-адр	АДР Delimobil Holding ORD SHS	2021-11-05	2021-11-05			
+Transportation	DMOB	ADR Delimobil Holding ORD SHS	DMOB-адр	АДР Delimobil Holding ORD SHS	2021-11-05	2021-11-05			
 Consumer	DSKY	Detsky mir	ДетскийМир	ПАО Детский мир	2017-02-10				
 Consumer	EVCO	EVC ао	iЕВК ао	Европ.Вещател.Компания ОАО ао	2012-04-16	2014-02-21			
 Consumer	FIVE	GDR X5 RetailGroup N.V.ORD SHS	FIVE-гдр	ГДР X5 RetailGroup N.V.ORD SHS	2018-02-01				
@@ -102,7 +102,7 @@ Consumer	KLVZ	KLVZ KRISTALL	Кристалл	Алкогольная Группа
 Consumer	KROT	KrasnyiOctyabr	КрасОкт-ао	КрасныйОктябрь ПАО - ао	2003-09-09				
 Consumer	KROTP	KrasnyiOctabr-1(pr)	КрасОкт-1п	КрасныйОктябрь-1п	2005-01-11				
 Consumer	LENT	Lenta IPJSC ORD SHS	Лента ао	Лента МКПАО ао	2021-12-01				
-Consumer	LMBZ	Lambumiz	Ламбумиз	Ламбумиз	2024-10-30				
+Industrials	LMBZ	Lambumiz	Ламбумиз	Ламбумиз	2024-10-30				
 Consumer	LNTA	IPJSC Lenta dr	Лента др	МКПАО Лента др	2014-03-06	2022-04-18			
 Consumer	MGNT	Magnit	Магнит ао	Магнит ПАО ао	2006-04-24			143658	25995224
 Consumer	MGNT-006D	Magnit-006D	Магнит-006	Магнит ОАО ао -006D	2011-12-23	2012-04-20		143658	25995224
@@ -134,7 +134,7 @@ Consumer	TZUM	TzUM	ЦУМ-2	ЦУМ-2	2004-04-28
 Consumer	USYN	UK Sinergia OAO	УКСинергия	УК Синергия ОАО ао	2011-03-04	2012-12-28			
 Consumer	VSEH	VI.ru	ВИ.ру	ВИ.ру	2024-07-05				
 Consumer	WBDF	WBDF	ВБД ПП ао	ВБД ПП (ОАО) ао	2004-02-26	2014-01-10			
-Consumer	WUSH	WHOOSH Holding	iВУШХолднг	ВУШ Холдинг ао	2022-12-14				
+Transportation	WUSH	WHOOSH Holding	iВУШХолднг	ВУШ Холдинг ао	2022-12-14				
 Consumer	ZHIV	Jivoy office ao	Живой Оф	Живой офис ОАО ао	2013-10-17	2017-03-01			
 Consumer	ZHIV-001D	Jivoy office 001D ao	iЖивойОф1D	Живой офис ОАО ао 001D	2013-07-03				
 Consumer	ZIRE	ZIRERA OAO ao	ЗИРЕРА ао	ЗИРЕРА ОАО - ао	2011-05-20	2014-05-30			
