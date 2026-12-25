@@ -448,12 +448,12 @@ Health Care	OZPH	Ozon Pharmaceuticals	ОзонФарм	Озон Фармацев
 Health Care	PHST	Pharmstandard JSC	Фармстанд	Фармстандарт ПАО ао	2007-07-06	2017-03-23			
 Health Care	PRMD	PROMOMED	ПРОМОМЕД	ПРОМОМЕД	2024-07-12				
 Health Care	VRPH	VEROFARM	ВЕРОФАРМ	ВЕРОФАРМ ПАО ао	2006-12-25	2015-03-20			
-Industrials	AMEZ	Ashinckiy metzavod PAO	АшинскийМЗ	Ашинский метзавод ПАО ао	2008-08-28				
-Industrials	APDS	Apparatura dal. svyazi ao	АпДалСв ао	Аппарат. дальней связи ОАО ао	2010-06-07	2012-08-14			
-Industrials	APDSP	Apparatura dal. svyazi ap	АпДалСв ап	Аппарат. дальней связи ОАО ап	2010-06-07	2012-08-14			
+Metals and Mining	AMEZ	Ashinckiy metzavod PAO	АшинскийМЗ	Ашинский метзавод ПАО ао	2008-08-28				
+Industrials	APDS	Apparatura dal. svyazi ao	АпДалСв ао	Аппарат. дальней связи ОАО ао	2010-06-07	2012-08-13			
+Industrials	APDSP	Apparatura dal. svyazi ap	АпДалСв ап	Аппарат. дальней связи ОАО ап	2010-06-07	2012-08-13			
 Industrials	CHKZ	CKPZ	ЧКПЗ ао	ЧКПЗ ПАО ао	2008-12-12				
-Industrials	CHMZ	ChMW ao	ЧМЗ ао	Чусовской мет.завод ОАО ао	2011-12-08	2012-07-10			
-Industrials	CHMZ-001D	ChMW 001D ao	ЧМЗ-01D ао	Чусовской мет.завод ОАО 001D	2011-12-08	2012-07-10			
+Industrials	CHMZ	ChMW ao	ЧМЗ ао	Чусовской мет.завод ОАО ао	2011-12-08	2012-07-09			
+Industrials	CHMZ-001D	ChMW 001D ao	ЧМЗ-01D ао	Чусовской мет.завод ОАО 001D	2011-12-08	2012-04-02			
 Industrials	DALM	Dalnevostochnii EnergoMash ao	iэнергомаш	Дальневост. завод знергомаш ао	2013-08-08	2016-06-28			
 Industrials	DIOD	Zavod DIOD ao	ЗаводДИОД	Завод ДИОД ПАО ао	2010-06-09				
 Industrials	DZRD	DZRD ao	ДонскЗР	Донской завод радиодеталей ао	2010-12-30				
@@ -461,13 +461,13 @@ Industrials	DZRDP	DZRD pref.	ДонскЗР п	Донской завод рад�
 Industrials	EELT	European Eltech	ЕвроЭлтех	ЕвропЭлектротехника ПАО ао	2017-09-07				
 Industrials	ELMT	ELEMENT	Элемент	Элемент	2024-06-06				
 Industrials	ERCO	Energ.Rus.Company ao	ЭРКО ао	Энерг.Рус.Компания ОАО ао	2011-12-14	2018-03-06			
-Industrials	ERCO02	Energ.Rus.Company ao 02	ЭРКО 2 ао	Энерг.Рус.Компания ОАО ао 2в.	2011-12-14	2018-03-06			
-Industrials	ERCO03	Energ.Rus.Company ao 03	ЭРКО 3 ао	Энерг.Рус.Компания ОАО ао 3в.	2011-12-14	2018-03-06			
-Industrials	ERCO04	Energ.Rus.Company ao 04	ЭРКО 4 ао	Энерг.Рус.Компания ОАО ао 4в.	2011-12-14	2018-03-06			
+Industrials	ERCO02	Energ.Rus.Company ao 02	ЭРКО 2 ао	Энерг.Рус.Компания ОАО ао 2в.	2011-12-14	2013-10-17			
+Industrials	ERCO03	Energ.Rus.Company ao 03	ЭРКО 3 ао	Энерг.Рус.Компания ОАО ао 3в.	2011-12-14	2013-10-17			
+Industrials	ERCO04	Energ.Rus.Company ao 04	ЭРКО 4 ао	Энерг.Рус.Компания ОАО ао 4в.	2011-12-14	2013-10-17			
 Industrials	GAZA	Gaz ao	ГАЗ ао	ГАЗ ПАО ао	2011-12-16				
 Industrials	GAZAP	Gaz (pref)	ГАЗ ап	ГАЗ ПАО ап	2018-03-30				
-Industrials	GRAZ	Gruppa Razguliay ao	Разгуляй	Группа Разгуляй (ПАО)-ао	2005-11-03	2017-05-11			
-Industrials	GTSS	GEOTECH Seismic Services ao	ГЕОТЕК ао	ГЕОТЕК Сейсморазведка ПАО ао	2015-08-07	2022-09-29			
+Consumer	GRAZ	Gruppa Razguliay ao	Разгуляй	Группа Разгуляй (ПАО)-ао	2005-11-03	2017-05-11			
+Oil, Gas and Coal	GTSS	GEOTECH Seismic Services ao	ГЕОТЕК ао	ГЕОТЕК Сейсморазведка ПАО ао	2015-08-07	2022-09-29			
 Industrials	HMSG	GDR Hydraulic M&S Gr ORD SHS	HMSG-гдр	ГДР Hydraulic M&S Gr ORD SHS	2021-05-25				
 Industrials	INCB	Incab Holding	Инкаб	Инкаб Холдинг	2026-06-24				
 Industrials	IRKT	Yakovlev-3	Яковлев-3	Яковлев ПАО ак.об.-3	2005-01-11			143159	8791616
@@ -478,13 +478,13 @@ Industrials	KMEZ	Kovrov Mech. Zavod	КМЗ	Ковровский механиче
 Industrials	KOMM	BF Kommunar ao	Коммунар	Бумажная фабрика Коммунар ОАО	2011-12-09	2014-11-14			
 Industrials	KRKO	TKZ Krasny Kotelshchik ao	ТКЗКК ао	ТКЗ Красный котельщик ПАО ао	2011-12-09	2022-12-13			
 Industrials	KRKOP	TKZ Krasny Kotelshchik ap	ТКЗКК ап	ТКЗ Красный котельщик ПАО ап	2011-12-09				
-Industrials	KTSB	KSB	КСБ ао	Костромск.сбыт.комп АО	2005-08-18				
-Industrials	KTSBP	KSB ap	КСБ ап	Костромск.сбыт.комп АО	2005-08-18				
-Industrials	KUNF	KUZOCM ao	КУЗОЦМ ао	Каменск-Уральский завод ПАО ао	2011-12-14	2021-10-11			
-Industrials	KUSTP	Kubanskaya step (pref)	КубанСт ап	Кубанская степь ПАО ап	2010-07-08	2015-11-27			
+Utilities	KTSB	KSB	КСБ ао	Костромск.сбыт.комп АО	2005-08-18	2024-03-26			
+Utilities	KTSBP	KSB ap	КСБ ап	Костромск.сбыт.комп АО	2005-08-18	2024-03-26			
+Metals and Mining	KUNF	KUZOCM ao	КУЗОЦМ ао	Каменск-Уральский завод ПАО ао	2011-12-14	2021-10-11			
+Consumer	KUSTP	Kubanskaya step (pref)	КубанСт ап	Кубанская степь ПАО ап	2010-07-08	2015-11-27			
 Industrials	KZMS	PAO Krasn zav met setok ORD	КЗМС	ПАО КЗМС ао	2006-05-11	2022-12-13			
-Industrials	LOMO	LOMO ao	ЛОМО ао	ЛОМО ОАО ао	2011-12-08	2012-08-10			
-Industrials	LOMOP	LOMO ap	ЛОМО ап	ЛОМО ОАО ап	2011-12-08	2012-08-10			
+Industrials	LOMO	LOMO ao	ЛОМО ао	ЛОМО ОАО ао	2011-12-08	2012-05-07			
+Industrials	LOMOP	LOMO ap	ЛОМО ап	ЛОМО ОАО ап	2011-12-08	2012-05-07			
 Industrials	LVHK	Levenguk ao	Левенгук	Левенгук ПАО ао	2012-11-28				
 Industrials	MASZ	Mash.Zavod ao	МашЗавод	Машиностроит. завод ПАО ао	2011-12-09	2015-11-11			
 Industrials	MORI	Morion ao	Морион ао	Морион ПАО ао	2011-12-14	2022-12-13			
@@ -500,23 +500,23 @@ Industrials	OMSH	Omskshina ao	Омскшина	Омскшина  (ПАО)	2010-0
 Industrials	OMZZ	OMZ	ОМЗ-ао	аоОбъединён. маш. заводы	2004-09-28	2014-08-07			
 Industrials	OMZZP	OMZ (pref)	ОМЗ-ап	апОбъединён.  маш. заводы	2004-09-28				
 Industrials	PAZA	Pavlovo Bus ao	ПавлАвт ао	Павловский автобус ПАО ао	2011-12-08				
-Industrials	PAVT	Promavtomatika	Промавт-ао	Промавтоматика НПО (ОАО) ао	2012-07-09	2014-11-25			
+Industrials	PAVT	Promavtomatika	Промавт-ао	Промавтоматика НПО (ОАО) ао	2012-07-09	2013-05-03			
 Industrials	PDMS	Podolskiy mash.zavod ao	ПодМашЗ ао	Подольский маш.завод ОАО ао	2011-12-08				
-Industrials	PLNT	Planeta ao	Планета ао	Планета ОАО ао	2012-03-28	2012-12-28			
+Industrials	PLNT	Planeta ao	Планета ао	Планета ОАО ао	2012-03-28	2012-12-27			
 Industrials	PLSM	Plazmek ao	Плазмек	Плазмек ПАО ао	2011-08-31	2019-06-19			
 Industrials	PMOT	Permskie motory	ПермМот ао	Пермские моторы (ОАО) ао	2008-10-14	2013-10-11			
 Industrials	PTRM	ProfTehResurs M ao	ПрофТехР М	ПрофТехРесурс М ОАО ао	2012-03-28				
 Industrials	RKKE	RKK Energia	ЭнергияРКК	РКК Энергия им.С.П.Королева ао	2008-05-29				
 Industrials	RLMN	Rollman GK ao	Роллман	Группа Компаний Роллман ПАО ао	2012-12-19	2020-11-13			
 Industrials	RLMNP	Rollman GK ap	Роллман-п	Группа Компаний Роллман ПАО ап	2014-05-05	2020-11-13			
-Industrials	RNAV	RNT ao	РНТ	РНТ ОАО ао	2010-07-07	2015-07-17			
-Industrials	RODNP	Rodina (pref)	Родина ап	Родина ПАО ап	2010-07-08	2017-05-04			
-Industrials	RUGR	Rusgrain Holding ao	Русгрэйн	Русгрэйн Холдинг ПАО ао	2010-08-13	2022-11-25			
+Information Technology	RNAV	RNT ao	РНТ	РНТ ОАО ао	2010-07-07	2016-12-08			
+Consumer	RODNP	Rodina (pref)	Родина ап	Родина ПАО ап	2010-07-08	2017-05-04			
+Consumer	RUGR	Rusgrain Holding ao	Русгрэйн	Русгрэйн Холдинг ПАО ао	2010-08-13	2022-11-25			
 Industrials	SGZH	Segezha	Сегежа	Сегежа ао	2021-04-28				
 Industrials	SELL	Selestra	Селестра	Селестра (ОАО) ао	2009-04-03	2017-03-01			
 Industrials	SEMZ	SEMZ ao	СЭМЗ ао	СофринЭкспМехЗавод ОАО ао	2010-10-22	2015-05-19			
 Industrials	SILM	Silovye Mashiny	Силовые машины	Силовые машины - ЗТЛ, ЛМЗ, Электросила, Энергомашэкспор	2003-05-23	2013-05-20			
-Industrials	SXPNP	Novoplastunovskoe (pref)	Новопл ап	Новопластуновское ПАО ап	2010-07-08	2015-09-21			
+Consumer	SXPNP	Novoplastunovskoe (pref)	Новопл ап	Новопластуновское ПАО ап	2010-07-08	2015-09-21			
 Industrials	TANL	TANTAL ao	ТАНТАЛ ао	ТАНТАЛ ПАО ао	2011-12-09	2019-10-08			
 Industrials	TANLP	TANTAL ap	ТАНТАЛ ап	ТАНТАЛ ПАО ап	2011-12-09	2019-10-08			
 Industrials	TGKO	Taganrogskiy komb.zavod ao	ТКЗ ао	Таганрогский комб.завод ОАО ао	2011-12-08	2015-10-27			
@@ -529,7 +529,7 @@ Industrials	UAZA	UAZ	УАЗ ао	ао УАЗ (ОАО)	2005-12-29	2015-07-07
 Industrials	UFMO	UMPO ao	УМПО ао	УМПО ао	2011-12-13	2015-02-20			
 Industrials	UNAC	Ob.aviastroitelnaya korp.	iАвиастКао	Об.авиастр.корп. ПАО ао	2013-09-17			163405	7058125
 Industrials	URKZ	Uralskaya kuznica ao	УрКузница	ПАО Уральская кузница ао	2012-05-11				
-Industrials	UUAZ	U-UAZ ao	У-УАЗ ао	У-УАЗ  ОАО ао	2008-08-28	2012-04-20			
+Industrials	UUAZ	U-UAZ ao	У-УАЗ ао	У-УАЗ  ОАО ао	2008-08-28	2012-10-01			
 Industrials	UWGN	OVK ao	ОВК ао	ПАО НПК ОВК ао	2015-04-29	2021-12-13			
 Industrials	UWGN-001D	OVK-001D ao	ОВК-001D	ПАО НПК ОВК 001D ао	2015-04-29	2015-06-16			
 Industrials	VTPR	OAO Voltair-Prom ao	Волтайр-Пр	Волтайр-Пром ОАО ао	2013-06-26	2014-03-31			
