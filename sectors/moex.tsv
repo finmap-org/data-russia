@@ -363,44 +363,44 @@ Financials	FLKO	FLK	ФЛК 01	ОАО Финанс-Лизинг	2004-05-18	2013-1
 Financials	FSRV	FinServis	ФинСерв ао	ФинСервис (ОАО) ао	2009-09-30	2012-12-28			
 Financials	FTRE	FG FUTURE ao	БУДУЩЕЕ ао	Финансовая группа БУДУЩЕЕ ао	2016-10-20	2020-04-09			
 Financials	GAZC	Gazkon ao	ГАЗКОН-ао	ГАЗКОН (ПАО) ао	2011-09-28	2017-05-15			
-Financials	GAZC-002D	Gazkon ao 002D	ГАЗКОН-02D	ГАЗКОН (ОАО) ао 002D	2011-12-16	2017-05-15			
+Financials	GAZC-002D	Gazkon ao 002D	ГАЗКОН-02D	ГАЗКОН (ОАО) ао 002D	2011-12-16	2012-03-20			
 Financials	GAZT	GAZ-Tek PAO ao	ГАЗ-Тек ао	ГАЗ-Тек ПАО ао	2012-01-26				
-Financials	GAZT-001D	GAZ-Tek OAO ao 001D	ГАЗ-Тек 1D	ГАЗ-Тек ОАО ао 001D	2012-01-26				
+Financials	GAZT-001D	GAZ-Tek OAO ao 001D	ГАЗ-Тек 1D	ГАЗ-Тек ОАО ао 001D	2012-01-26	2012-04-06			
 Financials	GTLC	PAO GTL ao	ПАОДжиТиЭл	ПАО ДжиТиЭл ао	2013-02-22	2016-03-18			
 Financials	HMBO	Khanty-M bank Otkritie ao	ХМБОткр ао	ПАО Ханты-М банк Открытие ао	2015-04-01	2016-08-19			
 Financials	KUZB	Bank Kuzneckiy	КузнецкийБ	Банк Кузнецкий ПАО ао	2012-09-05				
 Financials	LEAS	Europlan	Европлан	ПАО «ЛК «Европлан»	2024-03-29				
 Financials	LINK	Link Holdings ao	Линк Холд	Линк Холдингс (ОАО) ао	2011-11-11	2017-05-15			
-Financials	MBNK	MTS Bank	МТС Банк	МТС-Банк ао	2024-04-26				
+Financials	MBNK	MTS Bank	МТС Банк	МТС-Банк ао	2024-04-26				78199372
 Financials	MFBA	Moskovskaya Fond. Birja OAO ao	МФБ ао	Московская Фонд. Биржа ОАО ао	2011-04-07				
 Financials	MGKL	MGKL	МГКЛ	МГКЛ ао	2023-12-28				
 Financials	MMBM	BM-Bank	БМ-Банк	БМ-Банк акции об.	1994-12-28	2016-08-30			
 Financials	MNFD	MN-fond ao	МН-фонд ао	МН-фонд ПАО ао	2011-03-18	2019-03-18			
 Financials	MOEX	MoscowExchange	МосБиржа	ПАО Московская Биржа	2013-02-04			3632032	34129991
-Financials	MOBB	Moskovskii oblastnoi bank PAO	МосОблБанк	Московский областной банк ПАО	2012-07-20	2021-09-14			
+Financials	MOBB	Moskovskii oblastnoi bank PAO	МосОблБанк	Московский областной банк ПАО	2012-07-20	2021-09-14		1665625	
 Financials	NBTR	NB TRAST ao	ТРАСТ ао	НБ ТРАСТ ОАО ао	2014-03-19	2015-03-20			
-Financials	NMOS	OTKRITIE FK Bank OAO ao	ОткрФКБ ао	ОАО ОТКРЫТИЕ ФК Банк ао	2011-04-19	2014-11-28			
-Financials	OFCB	OTKRITIE FK Bank PAO ao	ОткрФКБ ао	ПАО ОТКРЫТИЕ ФК Банк ао	2014-12-01	2017-12-01			
-Financials	OPIN	INGRAD	ИНГРАД ао	ИНГРАД ПАО ао	2008-08-28	2020-03-27			
+Financials	NMOS	OTKRITIE FK Bank OAO ao	ОткрФКБ ао	ОАО ОТКРЫТИЕ ФК Банк ао	2011-04-19	2014-11-28		628653	
+Financials	OFCB	OTKRITIE FK Bank PAO ao	ОткрФКБ ао	ПАО ОТКРЫТИЕ ФК Банк ао	2014-12-01	2017-12-01		628653	
+Real Estate	OPIN	INGRAD	ИНГРАД ао	ИНГРАД ПАО ао	2008-08-28	2020-03-27		2164340	26015695
 Financials	OPTI	Optima Invest ao	ОптИнв ао	Оптима Инвест ОАО ао	2009-12-10	2012-12-28			
 Financials	OSFD	Ob.Sibirskiy Fond	ОбСибФ ао	Объединенный Сибирский Фонд (ОАО) ао	2009-09-10				
 Financials	PETR	Petrokommerzbank ao	Петр ао	Петрокоммерц КБ ОАО ао	2011-12-09	2015-06-11			
-Financials	PETR02	Petrokommerzbank 02 ao	Петр02 ао	Петрокоммерц КБ ОАО ао 02	2011-12-09				
-Financials	PETR03	Petrokommerzbank 03 ao	Петр03 ао	Петрокоммерц КБ ОАО ао 03	2011-12-09				
-Financials	PETR04	Petrokommerzbank 04 ao	Петр04 ао	Петрокоммерц КБ ОАО ао 04	2011-12-09				
-Financials	PETR05	Petrokommerzbank 05 ao	Петр05 ао	Петрокоммерц КБ ОАО ао 05	2011-12-09				
-Financials	PETR06	Petrokommerzbank 06 ao	Петр06 ао	Петрокоммерц КБ ОАО ао 06	2011-12-09				
-Financials	PRIN	Proektnie Investitsii	ПроектИ ао	ПРОЕКТНЫЕ ИНВЕСТИЦИИ (ОАО) ао	2009-12-28				
+Financials	PETR02	Petrokommerzbank 02 ao	Петр02 ао	Петрокоммерц КБ ОАО ао 02	2011-12-09	2013-11-19			
+Financials	PETR03	Petrokommerzbank 03 ao	Петр03 ао	Петрокоммерц КБ ОАО ао 03	2011-12-09	2013-11-19			
+Financials	PETR04	Petrokommerzbank 04 ao	Петр04 ао	Петрокоммерц КБ ОАО ао 04	2011-12-09	2013-11-19			
+Financials	PETR05	Petrokommerzbank 05 ao	Петр05 ао	Петрокоммерц КБ ОАО ао 05	2011-12-09	2013-11-19			
+Financials	PETR06	Petrokommerzbank 06 ao	Петр06 ао	Петрокоммерц КБ ОАО ао 06	2011-12-09	2013-11-19			
+Financials	PRIN	Proektnie Investitsii	ПроектИ ао	ПРОЕКТНЫЕ ИНВЕСТИЦИИ (ОАО) ао	2009-12-28	2016-10-25			
 Financials	PRMB	AKB Primorye	Приморье	АКБ Приморье ао	2011-05-03				
 Financials	PRMI	PROMINVEST ao	ПРОМИНВЕСТ	ПРОМИНВЕСТ ОАО ао	2012-03-05				
 Financials	PSBR	Promsvyazbank PAO ao	Промсвб ао	Промсвязьбанк ПАО ао	2012-10-10	2018-01-17			
-Financials	QIWI	QIWI PLC	iQIWI	QIWI PLC	2013-10-08				
-Financials	RAVN	Raven Property Group Limited	Raven	Raven Property Group Limited	2018-10-03	2022-06-28			
+Financials	QIWI	QIWI PLC	iQIWI	QIWI PLC	2013-10-08	2025-11-19			47066113
+Real Estate	RAVN	Raven Property Group Limited	Raven	Raven Property Group Limited	2018-10-03	2022-06-28			
 Financials	RDRB	RosDor Bank ao	РДБанк ао	РоссийскийДорож Банк ПАО ао	2013-10-31				
 Financials	REBR	Region. bank razvitiya ao	РегБР ао	Регион.банк развития (ПАО) ао	2010-04-27	2015-12-29			
 Financials	RENI	Renaissance Insurance	Ренессанс	Ренессанс Страхование ао	2021-10-20				
 Financials	RGSS	Rosgosstrakh ao	РГС СК ао	Росгосстрах СК ПАО ао	2013-11-19				
-Financials	ROSB	ROSBANK	Росбанк ао	РОСБАНК ПАО ао	2006-01-30				
+Financials	ROSB	ROSBANK	Росбанк ао	РОСБАНК ПАО ао	2006-01-30	2025-01-10		177274	
 Financials	RSTR	PIF IndexRTSStandard UKSber	ПИФИндРТС	ПИФИндексРТС Стандарт УКСбер	2011-11-21	2013-08-09			
 Financials	RU14AVAN8010	Avangard	Авангрд-ао	АКБ Авангард (ОАО)	2011-12-22				
 Financials	RU14MBSP7002	MBSP	МБСП	МБСП (ОАО) акции об.	2003-10-20				
@@ -411,24 +411,24 @@ Financials	SBERP	Sberbank (pref)	Сбербанк-п	Сбербанк Росси
 Financials	SFIN	SFI ao	ЭсЭфАй ао	ЭсЭфАй ПАО ао	2015-12-04				
 Financials	SPBE	SPB Exchange	СПБ Биржа	СПБ Биржа ао	2021-11-19				
 Financials	SVCB	Sovcombank	Совкомбанк	Совкомбанк ао	2023-12-15			3690466	67317219
-Financials	T	IPJSC TCS Holding	ТКСХолд ао	ТКС Холдинг МКПАО ао	2024-11-27			3124277	51138388
+Financials	T	IPJSC TCS Holding	ТКСХолд ао	ТКС Холдинг МКПАО ао	2024-11-28			3124277	51138388
 Financials	TAVR	Bank Tavricheskyi	Таврическ.	Банк Таврический(ОАО) -ао	2007-09-12	2015-04-13			
 Financials	TCBN	TransKreditBank	ТрКред ао	ОАО ТрансКредитБанк ао	2008-02-04	2013-11-07			
 Financials	TCSG	IPJSC TCS Holding	ТКСХолд ао	ТКС Холдинг МКПАО ао	2019-10-28	2024-11-27		3124277	51138388
 Financials	TFKF	TFK-Finance ao	ТФК-Финанс	ТФК-Финанс ао	2014-05-05	2016-03-10			
 Financials	TFKF-001D	TFK-Finance  ao 001D	ТФК-Ф ао01	ТФК-Финанс  ао 001D	2013-12-18	2015-01-26			
 Financials	TSKA	TSK-1 ao	ТСК-1 ао	ТСК-1 ОАО ао	2010-12-24	2012-12-28			
-Financials	UCSS	PAO OKS ao	ОКС ао	ПАО ОКС ао	2013-05-14				
-Financials	UCSS-001D	OAO OKS ao 001D	ОКС ао 01D	ОАО ОКС ао 001D	2013-03-21				
+Financials	UCSS	PAO OKS ao	ОКС ао	ПАО ОКС ао	2013-05-14	2023-10-17			
+Financials	UCSS-001D	OAO OKS ao 001D	ОКС ао 01D	ОАО ОКС ао 001D	2013-03-21	2013-12-13			
 Financials	UCSS-002D	OAO OKS ao 002D	ОКС-002Dао	ОАО ОКС 002D ао	2014-06-16	2014-09-01			
 Financials	UCSS-003D	PAO OKS ao 003D	ОКС-003Dао	ПАО ОКС ао 003D	2015-08-24	2015-09-01			
 Financials	URFD	UKORF ao	УКОРФ ао	УК Объед.резерв.фондов ПАО ао	2011-02-10	2017-06-29			
-Financials	USBN	BANK URALSIB ao	УралСиб ао	БАНК УРАЛСИБ ПАО ао	2011-12-14				
+Financials	USBN	BANK URALSIB ao	УралСиб ао	БАНК УРАЛСИБ ПАО ао	2011-12-14			1377583	
 Financials	VTBR	VTB	ВТБ ао	ао ПАО Банк ВТБ	2007-05-28			131613	6745788
 Financials	VZRZ	Vozrojdenie	Возрожд-ао	Банк Возрождение-ао	2005-01-11	2021-06-10			
 Financials	VZRZP	Vozrojdenie (pref)	Возрожд-п	Банк Возрождение - ап	2005-01-11	2021-06-10			
-Financials	WTCM	CMT	ЦМТ ао	Центр междун. торговлиПАО ао	2007-09-27				
-Financials	WTCMP	CMT (pref)	ЦМТ ап	Центр междун. торговлиПАО ап	2007-09-27				
+Real Estate	WTCM	CMT	ЦМТ ао	Центр междун. торговлиПАО ао	2007-09-27				
+Real Estate	WTCMP	CMT (pref)	ЦМТ ап	Центр междун. торговлиПАО ап	2007-09-27				
 Financials	YKST	Strategia	Стратег ао	УК Стратегия ОАО ао	2009-02-09	2012-12-28			
 Financials	YRSL	Bank VVB ao	БанкВВБ ао	ПАО Банк ВВБ ао	2004-05-21	2016-01-18			
 Financials	ZAPD-004D	Zapadny Bank ao 004D	Запад ао04	Западный Банк ао 004D	2013-08-09	2014-07-21			
